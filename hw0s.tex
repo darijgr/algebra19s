@@ -1652,7 +1652,7 @@ we will actually denote this value by
 $P \tup{a_1, a_2, \ldots, a_k}$ (in order to avoid being
 tempted by the overly suggestive notation
 $a_1 * a_2 * \cdots * a_k$
-into believing something that needs to proven first!),
+into believing something that needs to be proven first!),
 and we will define it recursively (in order to avoid having
 ``$\cdots$'' in our definition).
 Once this $P \tup{a_1, a_2, \ldots, a_k}$ is defined,
@@ -1668,11 +1668,10 @@ P \tup{a_1, a_2, \ldots, a_k}
 and this will show that the value
 $P \tup{a_1, a_2, \ldots, a_k}$
 is also obtained if we interpret the expression
-$a_1 * a_2 * \cdots * a_k$ starting with any of the $*$
-signs.
-(By induction, this freedom to start with any of the $*$
-signs means that we can also continue with any of the
-remaining $*$ signs, and so on.)
+$a_1 * a_2 * \cdots * a_k$ with any chosen $*$ sign serving as the
+last operation, after evaluating the two sub-expressions on its sides.
+(By induction, each of these sub-expressions may also be evaluated with
+any parenthesization.)
 
 Here is the definition we promised:
 
@@ -1723,7 +1722,7 @@ Now comes the actual exercise:
 
 \item[\textbf{(a)}]
 Prove that
-every positive integer $k$, every elements
+every positive integer $k$, every choice of elements
 $a_1, a_2, \ldots, a_k \in S$
 and every $i \in \set{1, 2, \ldots, k-1}$ satisfy
 \begin{equation}
@@ -1746,16 +1745,15 @@ a_1 * a_2 * \cdots * a_k
 = \tup{a_1 * a_2 * \cdots * a_i}
     * \tup{a_{i+1} * a_{i+2} * \cdots * a_k} ,
 \]
-which means precisely that you can start evaluating
-the expression $a_1 * a_2 * \cdots * a_k$ with any
-of the $*$ signs and you still get the same result.
-(Of course, the two smaller sub-expressions
+which means that we can choose any of the $*$ signs to serve
+as the last operation when evaluating $a_1 * a_2 * \cdots * a_k$
+(to be applied after the sub-expressions on its two sides have
+been evaluated), without changing the result.
+(By induction, the two smaller sub-expressions
 $a_1 * a_2 * \cdots * a_i$ and
-$a_{i+1} * a_{i+2} * \cdots * a_k$ can also be
-evaluated by starting with any of the $*$ signs,
-and so on.
-Thus, by induction, you can perform the $*$ operations
-in any order and still get the same result.)
+$a_{i+1} * a_{i+2} * \cdots * a_k$ may each be evaluated with any
+parenthesization. Thus, the whole expression may be evaluated with
+any parenthesization, and still gives the same result.)
 
 Note that this notation $a_1 * a_2 * \cdots * a_k$
 generalizes the sum $a_1 + a_2 + \cdots + a_k$ and the
@@ -1804,7 +1802,7 @@ and allowing $i$ to be $0$ or $k$:
 
 \item[\textbf{(b)}]
 Prove that 
-every nonnegative integer $k$, every elements
+every nonnegative integer $k$, every choice of elements
 $a_1, a_2, \ldots, a_k \in S$
 and every $i \in \set{0, 1, \ldots, k}$ satisfy
 \[
@@ -1881,7 +1879,7 @@ In other words, the following claim holds:
 
 \begin{statement}
 \textit{Claim 1:}
-Every elements $a_1, a_2, \ldots, a_{n-1} \in S$
+Every choice of elements $a_1, a_2, \ldots, a_{n-1} \in S$
 and every $i \in \set{1, 2, \ldots, n-2}$ satisfy
 \[
 P \tup{a_1, a_2, \ldots, a_{n-1}}
@@ -1896,7 +1894,7 @@ In other words, we must prove the following claim:
 
 \begin{statement}
 \textit{Claim 2:}
-Every elements $a_1, a_2, \ldots, a_n \in S$
+Every choice of elements $a_1, a_2, \ldots, a_n \in S$
 and every $i \in \set{1, 2, \ldots, n-1}$ satisfy
 \begin{equation}
 P \tup{a_1, a_2, \ldots, a_n}
@@ -2209,7 +2207,7 @@ in greater detail.
 Darij Grinberg,
 \textit{Math 5705: Enumerative Combinatorics,
 Fall 2018: Homework 0},
-\url{http://www.cip.ifi.lmu.de/~grinberg/t/18f/hw-template.pdf} .
+\url{https://darijgrinberg.gitlab.io/t/18f/hw-template.pdf} .
 
 \bibitem[GrKnPa94]{GKP}Ronald L. Graham, Donald E. Knuth, Oren Patashnik,
 \textit{Concrete Mathematics, Second Edition}, Addison-Wesley 1994.\\
@@ -2218,7 +2216,7 @@ See \url{https://www-cs-faculty.stanford.edu/~knuth/gkp.html} for errata.
 \bibitem[Grinbe19]{detnotes}Darij Grinberg,
 \textit{Notes on the combinatorial fundamentals of algebra},
 10 January 2019. \\
-\url{http://www.cip.ifi.lmu.de/~grinberg/primes2015/sols.pdf}
+\url{https://darijgrinberg.gitlab.io/primes2015/sols.pdf}
 \\
 The numbering of theorems and formulas in this link might shift
 when the project gets updated; for a ``frozen'' version whose

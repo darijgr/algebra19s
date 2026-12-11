@@ -18,7 +18,7 @@
 \usepackage[type={CC}, modifier={zero}, version={1.0},]{doclicense}
 %TCIDATA{OutputFilter=latex2.dll}
 %TCIDATA{Version=5.50.0.2960}
-%TCIDATA{LastRevised=Sunday, September 20, 2026 19:09:38}
+%TCIDATA{LastRevised=Thursday, December 10, 2026 21:25:37}
 %TCIDATA{SuppressPackageManagement}
 %TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
 %TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
@@ -165,7 +165,7 @@ University of Minnesota in Spring 2019. Occasionally, it also includes
 material that did not appear in the lectures.
 
 The website of the class is
-\url{https://www.cip.ifi.lmu.de/~grinberg/t/19s/index.html} ; you will find
+\url{https://darijgrinberg.gitlab.io/t/19s/index.html} ; you will find
 homework sets and midterms there.
 
 \subsection{Status}
@@ -176,8 +176,8 @@ degrees of completion (mostly readable, but sometimes not completely polished).
 \begin{noncompile}
 subsection: Organisation
 
-See \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/syll.pdf}{the syllabus}
-for the organization of this class and for the homework.
+See \href{https://darijgrinberg.gitlab.io/t/19s/syll.pdf}{the syllabus} for
+the organization of this class and for the homework.
 \end{noncompile}
 
 \subsection{Literature}
@@ -755,7 +755,7 @@ Let us now consider the case when $k=n$. This case will not help us solve the
 general problem, but it will show some ideas that we will encounter again and
 again in abstract algebra.
 
-We want to ensure that all $n$ people needed to reconstruct the secret
+We want to ensure that all $n$ people are needed to reconstruct the secret
 $\mathbf{a}$, while any $n-1$ of them will be completely clueless.
 
 It sounds reasonable to split $\mathbf{a}$ into $n$ parts, and give each
@@ -792,7 +792,7 @@ $a+b$.
 
 Division is not a binary operation on the set $\mathbb{Q}$. Indeed, if it was,
 then it would send the pair $\left(  1,0\right)  $ to some rational number
-called $1/0$; but there is no such integer.
+called $1/0$; but there is no such rational number.
 
 There are myriad more complicated binary operations around waiting for someone
 to name them. For example, you could define a binary operation $\smiley{}$ on
@@ -966,8 +966,9 @@ XOR-products\textquotedblright:
 
 \begin{proposition}
 \label{prop.intro.xor.prodm}Let $m$ be a positive integer. Let $\mathbf{a}%
-_{1},\mathbf{a}_{2},\ldots,\mathbf{a}_{m}$ be $m$ bitstrings. Then, the
-\textquotedblleft$\operatorname*{XOR}$-product\textquotedblright\ expression%
+_{1},\mathbf{a}_{2},\ldots,\mathbf{a}_{m}$ be $m$ bitstrings of the same
+length. Then, the \textquotedblleft$\operatorname*{XOR}$%
+-product\textquotedblright\ expression%
 \[
 \mathbf{a}_{1}\operatorname*{XOR}\mathbf{a}_{2}\operatorname*{XOR}%
 \mathbf{a}_{3}\operatorname*{XOR}\cdots\operatorname*{XOR}\mathbf{a}_{m}%
@@ -1034,8 +1035,8 @@ say that this expression is well-defined. This confirms Proposition
 
 Of course, proving Proposition \ref{prop.intro.xor.prodm} is less simple. Such
 a proof appears in Exercise 4 on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}
-(for more general binary operations than $\operatorname*{XOR}$).
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0} (for
+more general binary operations than $\operatorname*{XOR}$).
 
 \subsubsection{The $k=n$ case: an answer}
 
@@ -1045,8 +1046,8 @@ some bitstring $\mathbf{a}_{i}$ such that only all $n$ of them can recover
 $\mathbf{a}$ but any $n-1$ of them cannot gain any insight about $\mathbf{a}$.
 
 We let $\mathbf{a}_{1},\mathbf{a}_{2},\ldots,\mathbf{a}_{n-1}$ be $n-1$
-\textbf{uniformly} random bitstrings of the same length as $\mathbf{a}$.
-(Think of them as random gibberish.) Set%
+independent \textbf{uniformly} random bitstrings of the same length as
+$\mathbf{a}$. (Think of them as random gibberish.) Set%
 \[
 \mathbf{a}_{n}=\mathbf{a}\operatorname*{XOR}\mathbf{a}_{1}\operatorname*{XOR}%
 \mathbf{a}_{2}\operatorname*{XOR}\cdots\operatorname*{XOR}\mathbf{a}_{n-1}.
@@ -1111,8 +1112,8 @@ $n$ people can together recover the secret, but no $1$ person can learn
 anything about it alone.
 
 A really nice approach was suggested by Nathan (a student in class): We pick
-$n-1$ random bitstrings $\mathbf{x}_{1},\mathbf{x}_{2},\ldots,\mathbf{x}%
-_{n-1}$ of the same length as $\mathbf{a}$. Set
+$n-1$ independent uniformly random bitstrings $\mathbf{x}_{1},\mathbf{x}%
+_{2},\ldots,\mathbf{x}_{n-1}$ of the same length as $\mathbf{a}$. Set
 \[
 \mathbf{x}_{n}=\mathbf{a}\operatorname*{XOR}\mathbf{x}_{1}\operatorname*{XOR}%
 \mathbf{x}_{2}\operatorname*{XOR}\cdots\operatorname*{XOR}\mathbf{x}_{n-1};
@@ -1188,13 +1189,13 @@ the bitstring $010110$ of length $6$ becomes the integer%
 \]
 
 
-Choose two \textbf{uniformly random} bitstrings $\mathbf{c}$ and $\mathbf{b}$
-(of the same length as $\mathbf{a}$) and encode them as numbers $c$ and $b$
-(as just explained). Encode the secret $\mathbf{a}$ as a number $a$ as well
-(in the same way). Define the polynomial $\mathbf{f}\left(  x\right)
-=cx^{2}+bx+a$. Reveal to each person $i\in\left\{  1,2,\ldots,n\right\}  $ the
-value $\mathbf{f}\left(  i\right)  $ -- or, rather, a bitstring that encodes
-it in binary -- as $\mathbf{a}_{i}$.
+Choose two independent \textbf{uniformly random} bitstrings $\mathbf{c}$ and
+$\mathbf{b}$ (of the same length as $\mathbf{a}$) and encode them as numbers
+$c$ and $b$ (as just explained). Encode the secret $\mathbf{a}$ as a number
+$a$ as well (in the same way). Define the polynomial $\mathbf{f}\left(
+x\right)  =cx^{2}+bx+a$. Reveal to each person $i\in\left\{  1,2,\ldots
+,n\right\}  $ the value $\mathbf{f}\left(  i\right)  $ -- or, rather, a
+bitstring that encodes it in binary -- as $\mathbf{a}_{i}$.
 
 Any three of the $n$ values $\mathbf{f}\left(  i\right)  $ uniquely determine
 the polynomial $\mathbf{f}$ (because of Proposition
@@ -1265,9 +1266,12 @@ subtract, multiply and divide (so that we can define polynomials over it, and
 a polynomial of degree $\leq2$ is still uniquely determined by any $3$
 values). Assuming that this \textquotedblleft number system\textquotedblright%
 \ is large enough that we can encode bitstrings using \textquotedblleft
-numbers\textquotedblright\ of this system (instead of integers), we can then
-play the above game using this \textquotedblleft number
-system\textquotedblright\ and obtain actually uniformly random numbers.
+numbers\textquotedblright\ of this system (instead of integers), and has at
+least $n+1$ elements, we can then play the above game using this
+\textquotedblleft number system\textquotedblright: we choose $n$ distinct
+nonzero ``numbers''\ $\alpha_{1},\alpha_{2},\ldots,\alpha_{n}$ and give person
+$i$ the value $\mathbf{f}\left( \alpha_{i}\right) $ instead of $\mathbf{f}%
+\left( i\right) $.
 
 It turns out that such \textquotedblleft number systems\textquotedblright%
 \ exist. They are called \textit{finite fields}, and we will construct them
@@ -2180,7 +2184,7 @@ replace the second $a$ by $a^{\prime}$, of course.)
 
 More generally, we can make several such replacements at the same time.
 
-The PSE is one of the headstones of mathematical logic; it is the essence of
+The PSE is one of the cornerstones of mathematical logic; it is the essence of
 what it means for two objects to be equal.
 
 The \textit{principle of substitutivity for congruences} is similar, but far
@@ -3384,13 +3388,13 @@ Hence, $g$ is positive. This completes the proof of Proposition
 
 The following exercise shows that the set $\operatorname*{Div}\left(
 b_{1},b_{2},\ldots,b_{k}\right)  $ depends only on the \textbf{set} $\left\{
-b_{1},b_{2},\ldots,b_{k}\right\}  $, but not on the numbers $b_{1}%
-,b_{2},\ldots,b_{k}$ themselves. Thus, for example, any integers $a$, $b$ and
-$c$ satisfy $\operatorname*{Div}\left(  a,b,c,a\right)  =\operatorname*{Div}%
-\left(  c,a,b\right)  $ (since $\left\{  a,b,c,a\right\}  =\left\{
-c,a,b\right\}  $) and $\operatorname*{Div}\left(  a,a,b,a\right)
-=\operatorname*{Div}\left(  a,b,b\right)  $ (since $\left\{  a,a,b,a\right\}
-=\left\{  a,b,b\right\}  $).
+b_{1},b_{2},\ldots,b_{k}\right\}  $, but not on the order of the numbers
+$b_{1},b_{2},\ldots,b_{k}$ or on their multiplicities in this list. Thus, for
+example, any integers $a$, $b$ and $c$ satisfy $\operatorname*{Div}\left(
+a,b,c,a\right)  =\operatorname*{Div}\left(  c,a,b\right)  $ (since $\left\{
+a,b,c,a\right\}  =\left\{  c,a,b\right\}  $) and $\operatorname*{Div}\left(
+a,a,b,a\right)  =\operatorname*{Div}\left(  a,b,b\right)  $ (since $\left\{
+a,a,b,a\right\}  =\left\{  a,b,b\right\}  $).
 
 \begin{exercise}
 \label{exe.ent.Div.set}Let $b_{1},b_{2},\ldots,b_{k}$ be finitely many
@@ -3454,9 +3458,9 @@ example,%
 \gcd\left(  a,b,c,d,e\right)  =\gcd\left(  a,\gcd\left(  b,\gcd\left(
 c,\gcd\left(  d,e\right)  \right)  \right)  \right)
 \]
-for all $a,b,c,d,e\in\mathbb{Z}$. This is, in fact, a consequence of
-Proposition \ref{thm.ent.gcd.uniprop-mul} \textbf{(d)} (which we will prove
-later), applied several times.
+for all $a,b,c,d,e\in\mathbb{Z}$. This is, in fact, a consequence of Theorem
+\ref{thm.ent.gcd.uniprop-mul} \textbf{(d)} (which we will prove later),
+applied several times.
 
 First, let us observe several properties of greatest common divisors:
 
@@ -4154,12 +4158,12 @@ $a$ or the divisors of $b$ can be found!
 
 The following exercise shows that the number $\gcd\left(  b_{1},b_{2}%
 ,\ldots,b_{k}\right)  $ depends only on the \textbf{set} $\left\{  b_{1}%
-,b_{2},\ldots,b_{k}\right\}  $, but not on the numbers $b_{1},b_{2}%
-,\ldots,b_{k}$ themselves. Thus, for example, any integers $a$, $b$ and $c$
-satisfy $\gcd\left(  a,b,c,a\right)  =\gcd\left(  c,a,b\right)  $ (since
-$\left\{  a,b,c,a\right\}  =\left\{  c,a,b\right\}  $) and $\gcd\left(
-a,a,b,a\right)  =\gcd\left(  a,b,b\right)  $ (since $\left\{  a,a,b,a\right\}
-=\left\{  a,b,b\right\}  $).
+,b_{2},\ldots,b_{k}\right\}  $, but not on the order of the numbers
+$b_{1},b_{2},\ldots,b_{k}$ or on their multiplicities in this list. Thus, for
+example, any integers $a$, $b$ and $c$ satisfy $\gcd\left(  a,b,c,a\right)
+=\gcd\left(  c,a,b\right)  $ (since $\left\{  a,b,c,a\right\}  =\left\{
+c,a,b\right\}  $) and $\gcd\left(  a,a,b,a\right)  =\gcd\left(  a,b,b\right)
+$ (since $\left\{  a,a,b,a\right\}  =\left\{  a,b,b\right\}  $).
 
 \begin{exercise}
 \label{exe.ent.gcd.set}Let $b_{1},b_{2},\ldots,b_{k}$ be finitely many
@@ -5824,11 +5828,10 @@ x^{d}-y^{d}$. This proves Lemma \ref{lem.ent.xd-yd} \textbf{(a)}.
 \left(  a-b\right)  \left(  a^{k-1}+a^{k-2}b+a^{k-3}b^{2}+\cdots
 +ab^{k-2}+b^{k-1}\right)  =a^{k}-b^{k} \label{pf.lem.ent.xd-yd.1}%
 \end{equation}
-for every $a,b\in\mathbb{Q}$ and $k\in\mathbb{N}$. (This is a well-known
+for every $a,b\in\mathbb{Q}$ and every $k\in\mathbb{N}$. (This is a well-known
 identity, and it appears (with $k$ renamed as $n$) as the first half of
-Exercise 1 on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.)
-Applying this identity to $a=x$, $b=y$ and $k=d$, we obtain%
+Exercise 1 on \href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework
+set \#0}.) Applying this identity to $a=x$, $b=y$ and $k=d$, we obtain%
 \[
 \left(  x-y\right)  \left(  x^{d-1}+x^{d-2}y+x^{d-3}y^{2}+\cdots
 +xy^{d-2}+y^{d-1}\right)  =x^{d}-y^{d}.
@@ -6694,13 +6697,13 @@ Theorem \ref{thm.ent.crt1} has gotten its name from the fact that
 \href{https://en.wikipedia.org/wiki/Chinese_remainder_theorem#History}{a first
 glimpse of it appears in \textquotedblleft Master Sun's Mathematical
 Manual\textquotedblright\ from the 3rd century AD}; it took centuries until it
-become a theorem with proof and precise statement.
+became a theorem with proof and precise statement.
 
 The claim of Theorem \ref{thm.ent.crt1} \textbf{(b)} is often restated as
 \textquotedblleft This integer $x$ (i.e., the integer $x$ satisfying $\left(
 x\equiv a\operatorname{mod}m\text{ and }x\equiv b\operatorname{mod}n\right)
 $) is unique modulo $mn$\textquotedblright. The \textquotedblleft modulo
-$mn$\textquotedblright\ here signifies that what we are not claiming literal
+$mn$\textquotedblright\ here signifies that we are not claiming literal
 uniqueness (which would mean that if $x_{1}$ and $x_{2}$ are two such integers
 $x$, then $x_{1}=x_{2}$), but merely claiming a weaker form (namely, that if
 $x_{1}$ and $x_{2}$ are two such integers $x$, then $x_{1}\equiv
@@ -7222,7 +7225,7 @@ Proposition \ref{prop.ent.gcd.props1} \textbf{(f)} (applied to $a=i$ and
 $b=p$) shows that $\gcd\left(  i,p\right)  \mid i$ and $\gcd\left(
 i,p\right)  \mid p$. From $\gcd\left(  i,p\right)  \mid i$ and $i\neq0$, we
 obtain $\left\vert \gcd\left(  i,p\right)  \right\vert \leq\left\vert
-i\right\vert $ (by Exercise \ref{prop.ent.div.1} \textbf{(b)}, applied to
+i\right\vert $ (by Proposition \ref{prop.ent.div.1} \textbf{(b)}, applied to
 $a=\gcd\left(  i,p\right)  $ and $b=i$). In view of $\left\vert \gcd\left(
 i,p\right)  \right\vert =\gcd\left(  i,p\right)  $ and $\left\vert
 i\right\vert =i$, this rewrites as $\gcd\left(  i,p\right)  \leq i$. Hence,
@@ -7413,13 +7416,13 @@ conclude that $e\geq d$ (since $e$ is a divisor $q$ of $n$ such that $q>1$).
 Combined with $e\neq d$, this yields $e>d$.
 
 But $e\mid d$ and $d\neq0$ (since $d>1>0$). Hence, $\left\vert e\right\vert
-\leq\left\vert d\right\vert $ (by Exercise \ref{prop.ent.div.1} \textbf{(b)},
-applied to $a=e$ and $b=d$). Since $e$ is positive, we have $\left\vert
-e\right\vert =e$, so that $e=\left\vert e\right\vert \leq\left\vert
-d\right\vert =d$ (since $d$ is positive). This contradicts $e>d$. This
-contradiction shows that our assumption (that $e\notin\left\{  1,d\right\}  $)
-was false. Thus, we have proven that $e\in\left\{  1,d\right\}  $. In other
-words, $e$ is either $1$ or $d$.
+\leq\left\vert d\right\vert $ (by Proposition \ref{prop.ent.div.1}
+\textbf{(b)}, applied to $a=e$ and $b=d$). Since $e$ is positive, we have
+$\left\vert e\right\vert =e$, so that $e=\left\vert e\right\vert
+\leq\left\vert d\right\vert =d$ (since $d$ is positive). This contradicts
+$e>d$. This contradiction shows that our assumption (that $e\notin\left\{
+1,d\right\}  $) was false. Thus, we have proven that $e\in\left\{
+1,d\right\}  $. In other words, $e$ is either $1$ or $d$.
 
 Now, forget that we fixed $e$. We thus have proven that if $e$ is any positive
 divisor of $d$, then $e\in\left\{  1,d\right\}  $. In other words, any
@@ -9133,15 +9136,15 @@ $ must be one of the two numbers $v_{p}\left(  n\right)  $ and $v_{p}\left(
 m\right)  $, but we have just seen that $v_{p}\left(  h\right)  $ is $\leq$ to
 each of these two numbers).
 
-Now, forget that we fixed $p$. We thus have show that each prime $p$ satisfies
-$v_{p}\left(  h\right)  \leq\min\left\{  v_{p}\left(  n\right)  ,v_{p}\left(
-m\right)  \right\}  $. Hence, (\ref{eq.lem.ent.prime.prod|prod.claim})
-(applied to $a_{p}=v_{p}\left(  h\right)  $ and $b_{p}=\min\left\{
-v_{p}\left(  n\right)  ,v_{p}\left(  m\right)  \right\}  $) yields
-$\prod\limits_{p\text{ prime}}p^{v_{p}\left(  h\right)  }\mid\prod
-\limits_{p\text{ prime}}p^{\min\left\{  v_{p}\left(  n\right)  ,v_{p}\left(
-m\right)  \right\}  }$. But $h$ is positive; hence, Corollary
-\ref{cor.ent.prime.can-fac} (applied to $h$ instead of $n$) yields%
+Now, forget that we fixed $p$. We thus have shown that each prime $p$
+satisfies $v_{p}\left(  h\right)  \leq\min\left\{  v_{p}\left(  n\right)
+,v_{p}\left(  m\right)  \right\}  $. Hence,
+(\ref{eq.lem.ent.prime.prod|prod.claim}) (applied to $a_{p}=v_{p}\left(
+h\right)  $ and $b_{p}=\min\left\{  v_{p}\left(  n\right)  ,v_{p}\left(
+m\right)  \right\}  $) yields $\prod\limits_{p\text{ prime}}p^{v_{p}\left(
+h\right)  }\mid\prod\limits_{p\text{ prime}}p^{\min\left\{  v_{p}\left(
+n\right)  ,v_{p}\left(  m\right)  \right\}  }$. But $h$ is positive; hence,
+Corollary \ref{cor.ent.prime.can-fac} (applied to $h$ instead of $n$) yields%
 \[
 h=\prod\limits_{p\text{ prime}}p^{v_{p}\left(  h\right)  }\mid\prod
 \limits_{p\text{ prime}}p^{\min\left\{  v_{p}\left(  n\right)  ,v_{p}\left(
@@ -9255,7 +9258,7 @@ p^{\min\left\{  v_{p}\left(  b_{1}\right)  ,v_{p}\left(  b_{2}\right)
 ,\ldots,v_{p}\left(  b_{k}\right)  \right\}  }
 \label{eq.prop.ent.prime.gcd-k.gcd}%
 \end{equation}
-an%
+and%
 \begin{equation}
 \operatorname{lcm}\left(  b_{1},b_{2},\ldots,b_{k}\right)  =\prod_{p\text{
 prime}}p^{\max\left\{  v_{p}\left(  b_{1}\right)  ,v_{p}\left(  b_{2}\right)
@@ -10338,7 +10341,7 @@ over. So $0.\overline{285714}=0.285714285714285714\ldots$.}) have purely
 periodic decimal expansions, while others (such as $\dfrac{1}{12}%
 =0.08\overline{3}=0.0833333\ldots$ or $\dfrac{1}{2}=0.5\overline
 {0}=0.50000\ldots$) have their periods start only after some initial
-nonrepeating block. We refer \cite[\S 4]{Conrad-Euler} to the details of
+nonrepeating block. We refer to \cite[\S 4]{Conrad-Euler} for the details of
 this.\footnote{In brief, the rule is as follows: Any fraction $\dfrac{a}{b}$
 with $a,b\in\mathbb{Z}$ (and $b\neq0$) has such a decimal representation with
 a period. (A \textit{period} means a part that gets repeated over and over.) A
@@ -10523,15 +10526,14 @@ The map $f$ is surjective.
 Indeed, $i\in C$. By the definition of $C$, this means that $i\in\left\{
 0,1,\ldots,n-1\right\}  $ and $i\perp n$.
 
-But Proposition \ref{thm.ent.coprime.modinv} \textbf{(b)} shows that there
-exists an $a^{\prime}\in\mathbb{Z}$ such that $aa^{\prime}\equiv
-1\operatorname{mod}n$ (since $a\perp n$). Consider this $a^{\prime}$, and
-denote it by $u$. Thus, $u$ is an element of $\mathbb{Z}$ and satisfies
-$au\equiv1\mod n$. From $ua=au\equiv1\mod n$, we conclude that there exists an
-$u^{\prime}\in\mathbb{Z}$ such that $uu^{\prime}\equiv1\mod n$ (namely,
-$u^{\prime}=a$). Hence, Theorem \ref{thm.ent.coprime.modinv} \textbf{(c)}
-(applied to $u$ and $u^{\prime}$ instead of $a$ and $a^{\prime}$) shows that
-$u\perp n$.
+But Theorem \ref{thm.ent.coprime.modinv} \textbf{(b)} shows that there exists
+an $a^{\prime}\in\mathbb{Z}$ such that $aa^{\prime}\equiv1\operatorname{mod}n$
+(since $a\perp n$). Consider this $a^{\prime}$, and denote it by $u$. Thus,
+$u$ is an element of $\mathbb{Z}$ and satisfies $au\equiv1\mod n$. From
+$ua=au\equiv1\mod n$, we conclude that there exists an $u^{\prime}%
+\in\mathbb{Z}$ such that $uu^{\prime}\equiv1\mod n$ (namely, $u^{\prime}=a$).
+Hence, Theorem \ref{thm.ent.coprime.modinv} \textbf{(c)} (applied to $u$ and
+$u^{\prime}$ instead of $a$ and $a^{\prime}$) shows that $u\perp n$.
 
 Now, Corollary \ref{cor.ent.quo-rem.remmod} \textbf{(a)} (applied to $ui$
 instead of $u$) shows that \newline$\left(  ui\right)  \%n\in\left\{
@@ -11838,10 +11840,10 @@ n-k+1\right)  }{k!}=\dfrac{\prod_{i=0}^{k-1}\left(  n-i\right)  }{k!}.
 \end{definition}
 
 This definition is exactly the definition of $\dbinom{n}{k}$ that we used in
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
-It is also almost exactly the definition given in \cite[(5.1)]{GKP} (except
-that we are allowing $k$ to be non-integer, while the authors of \cite{GKP} do
-not). Definition \ref{def.binom.binom} \textbf{(a)} is also identical with the
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}. It is
+also almost exactly the definition given in \cite[(5.1)]{GKP} (except that we
+are allowing $k$ to be non-integer, while the authors of \cite{GKP} do not).
+Definition \ref{def.binom.binom} \textbf{(a)} is also identical with the
 definition of binomial coefficients in \cite{detnotes}. Our choice to require
 $n\in\mathbb{Q}$ is more or less arbitrary -- we could have as well made the
 same definition for $n\in\mathbb{R}$ or $n\in\mathbb{C}$ (but I am not aware
@@ -11910,11 +11912,12 @@ triangle}}}, which starts as follows:%
 \ .
 \]
 In this table, the binomial coefficient $\dbinom{n}{k}$ appears as the $k$-th
-entry (from the left) of the $n$-th row (but we count the rows from $0$; that
-is, the topmost row, consisting just of a single \textquotedblleft%
-$1$\textquotedblright, is actually the $0$-th row). We advise the reader to
-peruse \href{https://en.wikipedia.org/wiki/Pascal's_triangle}{the Wikipedia
-article} for the history and the multiple illustrious properties of Pascal's triangle.
+entry (from the left) of the $n$-th row (but we count both rows and entries
+from $0$; thus, the leftmost entry is entry $0$, and the topmost row,
+consisting just of a single \textquotedblleft$1$\textquotedblright, is
+actually the $0$-th row). We advise the reader to peruse
+\href{https://en.wikipedia.org/wiki/Pascal's_triangle}{the Wikipedia article}
+for the history and the multiple illustrious properties of Pascal's triangle.
 
 The expression $\dbinom{n}{k}$ is pronounced as \textquotedblleft$n$ choose
 $k$\textquotedblright. The reason for the word \textquotedblleft
@@ -11935,7 +11938,7 @@ $n\geq k$. Then,%
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.n!k!}.]This was Exercise 3 \textbf{(a)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 Several authors use the formula $\dbinom{n}{k}=\dfrac{n!}{k!\left(
@@ -11956,7 +11959,7 @@ $k>n$. Then,
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.k>n0}.]This was Exercise 3 \textbf{(b)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 \begin{theorem}
@@ -11992,8 +11995,7 @@ when applying it!
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.symmetry}.]This was Exercise 3 \textbf{(c)}
-on \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set
-\#0}.
+on \href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 \begin{theorem}
@@ -12009,7 +12011,7 @@ negation formula}.
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.upneg-n}.]This was Exercise 3 \textbf{(d)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 \begin{theorem}
@@ -12030,7 +12032,7 @@ $-st row).}.
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.rec}.]This was Exercise 3 \textbf{(e)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 \begin{theorem}
@@ -12043,7 +12045,7 @@ k\dbinom{n}{k}=n\dbinom{n-1}{k-1}.
 
 \begin{proof}
 [Proof of Theorem \ref{thm.binom.abs}.]This was Exercise 3 \textbf{(f)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.
 \end{proof}
 
 \subsubsection{Combinatorial interpretation}
@@ -12773,8 +12775,8 @@ Proposition \ref{prop.binom.Z->Z} shows that binomial coefficients $\dbinom
 {n}{k}$ are integers whenever $n$ is an integer. This allows us to study
 divisibilities and congruences between binomial coefficients (and you have
 seen a few of them on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw1s.pdf}{homework set \#1}).
-One of the most important such divisibilities is the following fact:
+\href{https://darijgrinberg.gitlab.io/t/19s/hw1s.pdf}{homework set \#1}). One
+of the most important such divisibilities is the following fact:
 
 \begin{theorem}
 \label{thm.binom.p|bin}Let $p$ be a prime. Let $k\in\left\{  1,2,\ldots
@@ -13050,8 +13052,8 @@ These $a_{3},a_{2},a_{1},a_{0}$ are integers -- exactly as Theorem
 \ref{thm.ivp.binomial} \textbf{(b)} says.
 
 I sketched a proof of Theorem \ref{thm.ivp.binomial} \textbf{(b)} in a talk in
-2013 ( \url{https://www.cip.ifi.lmu.de/~grinberg/storrs2013.pdf} )\footnote{In
-this talk, I refer to integer-valued polynomials as \textquotedblleft
+2013 ( \url{https://darijgrinberg.gitlab.io/storrs2013.pdf} )\footnote{In this
+talk, I refer to integer-valued polynomials as \textquotedblleft
 integral-valued polynomials\textquotedblright.}. See also \cite{daSilv12} for
 a self-contained proof.
 
@@ -13592,8 +13594,9 @@ Thus, all but finitely many primes $p$ satisfy $v_{p}\left(  n\right)  =0$
 In other words, the set of all primes $p$ satisfying $v_{p}\left(  n\right)
 \neq0$ is finite. Let $P$ be this set. Thus, $P$ is finite.
 
-Let $\left(  p_{1},p_{2},\ldots,p_{u}\right)  $ be a list of elements of $P$,
-with no repetitions.\footnote{Such a list exists, since $P$ is finite.} Thus,
+Let $\left(  p_{1},p_{2},\ldots,p_{u}\right)  $ be a list of all elements of
+$P$, with no repetitions.\footnote{Such a list exists, since $P$ is finite.}
+Thus,
 \[
 \left\{  p_{1},p_{2},\ldots,p_{u}\right\}  =P.
 \]
@@ -13888,7 +13891,7 @@ element is the $0$-tuple $\left(  {}\right)  $ (also known as the empty list).)
 
 Lemma \ref{lem.prodrule.nums} is essentially a version of the distributivity
 law (or the \href{https://en.wikipedia.org/wiki/FOIL_method}{FOIL method}) for
-expanding a product of several sums, each of which has several factors. For
+expanding a product of several sums, each of which has several addends. For
 example, if we take $n=3$ and $Z_{i}=\left\{  1,2\right\}  $ for each
 $i\in\left\{  1,2,3\right\}  $, then Lemma \ref{lem.prodrule.nums} says that%
 \begin{align*}
@@ -15539,7 +15542,7 @@ aR_{2}b\right)  $.]
 \subsection{\label{sect.eqrel.Z/n}$\mathbb{Z}/n$ (\textquotedblleft integers
 modulo $n$\textquotedblright)}
 
-We now come to one of the most important example of equivalence classes: the
+We now come to one of the most important examples of equivalence classes: the
 residue classes of integers modulo a given positive integer $n$.
 
 \begin{convention}
@@ -16002,8 +16005,9 @@ f:\left.  S/\sim\right.   &  \rightarrow T,\\
 \left[  s\right]  _{\sim}  &  \mapsto F\left(  s\right)  ,
 \end{align*}
 where $F\left(  s\right)  $ is some element of $T$ for each $s\in S$. (That
-is, we want to define a map $f:S\rightarrow T$ such that every $s\in S$
-satisfies $f\left(  \left[  s\right]  _{\sim}\right)  =F\left(  s\right)  $.)
+is, we want to define a map $f:\left.  S/\sim\right.  \rightarrow T$ such that
+every $s\in S$ satisfies $f\left(  \left[  s\right]  _{\sim}\right)  =F\left(
+s\right)  $.)
 
 In order to ensure that this $f$ is well-defined, we need to verify that if
 $s_{1}$ and $s_{2}$ are two elements of $S$ such that $\left[  s_{1}\right]
@@ -16114,13 +16118,13 @@ shown that $\operatorname*{mult}\nolimits_{c}^{\prime}$ is well-defined.
 On the other hand, if we tried to define a map%
 \begin{align*}
 \operatorname*{first}:\left.  A^{k}/\underset{\operatorname*{perm}}{\sim
-}\right.   &  \rightarrow\mathbb{N},\\
+}\right.   &  \rightarrow A,\\
 \left[  \mathbf{a}\right]  _{\underset{\operatorname*{perm}}{\sim}}  &
 \mapsto\left(  \text{the first entry of }\mathbf{a}\right)
 \end{align*}
-(assuming that $k>0$, so that an ordered $k$-tuple does indeed have a first
-entry), then we would run into troubles, because it is \textbf{not} true that
-if $\mathbf{a}_{1}$ and $\mathbf{a}_{2}$ are two elements of $A^{k}$ such that
+(assuming that $k\geq2$ and that $A$ contains at least two distinct elements),
+then we would run into troubles, because it is \textbf{not} true that if
+$\mathbf{a}_{1}$ and $\mathbf{a}_{2}$ are two elements of $A^{k}$ such that
 $\left[  \mathbf{a}_{1}\right]  _{\underset{\operatorname*{perm}}{\sim}%
 }=\left[  \mathbf{a}_{2}\right]  _{\underset{\operatorname*{perm}}{\sim}}$,
 then $\left(  \text{the first entry of }\mathbf{a}_{1}\right)  =\left(
@@ -16449,7 +16453,7 @@ many factors different from $1$).
 \item[\textbf{(c)}] We have $r\in\mathbb{Z}$ if and only if each prime $p$
 satisfies $w_{p}\left(  r\right)  \geq0$.
 
-\item[\textbf{(d)}] We have the logical equivalence%
+\item[\textbf{(d)}] Let $m\in\mathbb{Z}$. We have the logical equivalence%
 \begin{align*}
 &  \ \left(  \text{there exists a }k\in\mathbb{N}\text{ satisfying }m^{k}%
 r\in\mathbb{Z}\right) \\
@@ -17547,7 +17551,7 @@ s  &  \mapsto\left[  s\right]  _{n}%
 \end{align*}
 is bijective\footnote{We also have explicitly proven this fact during our
 proof of Theorem \ref{thm.eqrel.Z/n.explicit}.}. Consider this map $P$. For
-each integer $a$, we have the logical equivalence%
+each $a\in\left\{ 0,1,\ldots,n-1\right\} $, we have the logical equivalence%
 \begin{equation}
 \left(  \underbrace{P\left(  a\right)  }_{\substack{=\left[  a\right]
 _{n}\\\text{(by the definition of }P\text{)}}}\in U_{n}\right)
@@ -18457,8 +18461,8 @@ Similarly, $\pi_{mn,m}\left(  \beta\right)  =\left[  b\right]  _{m}$. Hence,%
 \]
 (by the definition of multiplication on $\mathbb{Z}/m$). Comparing this with
 $\pi_{mn,m}\left(  \alpha\beta\right)  =\left[  ab\right]  _{m}$, we obtain
-$\pi_{mn,m}\left(  \alpha\right)  \cdot\pi_{mn,m}\left(  \beta\right)  $. This
-proves Claim 1.]
+$\pi_{mn,m}\left(  \alpha\beta\right)  =\pi_{mn,m}\left(  \alpha\right)
+\cdot\pi_{mn,m}\left(  \beta\right)  $. This proves Claim 1.]
 
 Also, from $U_{m}\subseteq\mathbb{Z}/m$ and $U_{n}\subseteq\mathbb{Z}/n$, we
 obtain $U_{m}\times U_{n}\subseteq\left(  \mathbb{Z}/m\right)  \times\left(
@@ -18846,12 +18850,12 @@ whether $e\perp\ell$; if not, then pick another $e$, and keep repeating this
 until you hit an $e$ such that $e\perp\ell$\textquotedblright. In theory, you
 could be unlucky and keep picking bad $e$'s forever; but in reality, you will
 soon hit an $e$ that satisfies $e\perp\ell$.}.) This number $e$ will be called
-the \textit{encryption key}, and Albert keeps it private.
+the \textit{encryption key}.
 
 \item Albert computes a positive modular inverse $d$ of $e$ modulo $\ell$
 (that is, a positive integer $d$ such that $ed\equiv1\operatorname{mod}\ell$).
 This number $d$ exists by Theorem \ref{thm.ent.coprime.modinv} \textbf{(b)};
-it will be called the \textit{decryption key}.
+it will be called the \textit{decryption key}, and Albert keeps it private.
 
 \item Albert publishes the pair $\left(  e,m\right)  $ as his \textit{public
 key}.
@@ -19377,8 +19381,8 @@ b-d\right)  i;\label{eq.CC.motivate.-}\\
 }_{=-1}=ac+adi+bci-bd\nonumber\\
 &  =\left(  ac-bd\right)  +\left(  ad+bc\right)  i;\label{eq.CC.motivate.*}\\
 \dfrac{a+bi}{c+di}  &  =\dfrac{\left(  a+bi\right)  \left(  c-di\right)
-}{\left(  c+di\right)  \left(  c-di\right)  }=\dfrac{ac-adi+bci+bdi^{2}%
-}{cc-cdi+dci-ddi^{2}}=\dfrac{ac-adi+bci+bd\left(  -1\right)  }%
+}{\left(  c+di\right)  \left(  c-di\right)  }=\dfrac{ac-adi+bci-bdi^{2}%
+}{cc-cdi+dci-ddi^{2}}=\dfrac{ac-adi+bci-bd\left(  -1\right)  }%
 {cc-cdi+dci-dd\left(  -1\right)  }\nonumber\\
 &  =\dfrac{\left(  ac+bd\right)  +\left(  bc-ad\right)  i}{c^{2}+d^{2}%
 }\ \ \ \ \ \ \ \ \ \ \left(  \text{if }c,d\text{ are not both }0\right)  .
@@ -20392,12 +20396,12 @@ are the vertices of a square centered at the origin:%
 \]
 
 
-More generally, if $\beta$ is a complex number, then multiplication by $\beta$
-(that is, the map $\mathbb{C}\rightarrow\mathbb{C},\ \alpha\mapsto\alpha\beta
-$) is a similitude transformation (so it preserves angles and ratios of
-lengths); more precisely it is a rotation around the origin composed with a
-homothety from the origin. Combined with the fact that it sends $1$ to $\beta
-$, this uniquely determines it.
+More generally, if $\beta$ is a nonzero complex number, then multiplication by
+$\beta$ (that is, the map $\mathbb{C}\rightarrow\mathbb{C},\ \alpha
+\mapsto\alpha\beta$) is a similitude transformation (so it preserves angles
+and ratios of lengths); more precisely it is a rotation around the origin
+composed with a homothety from the origin. Combined with the fact that it
+sends $1$ to $\beta$, this uniquely determines it.
 
 This is just the beginning of a rather helpful dictionary between elementary
 plane geometry and the algebra of complex numbers. See \cite{AndAnd14} for
@@ -20720,7 +20724,7 @@ We thus obtain $\dfrac{\operatorname*{N}\left(  \alpha\right)  }%
 \textbf{(e)} follows.
 \end{proof}
 
-The properties of the norm of a complex numbers let us see an old fact in new
+The properties of the norm of a complex number let us see an old fact in new
 light: Remember the Brahmagupta--Fibonacci identity
 (\ref{eq.intro.sum-of-2sq.sum*sum}), which said that%
 \[
@@ -23000,7 +23004,7 @@ We must prove (\ref{pf.thm.Z[i].bezout.a.nem}). If $\alpha=0$, then
 (\ref{pf.thm.Z[i].bezout.a.nem}) is very easy: Indeed, from $\beta
 \in\operatorname*{Div}\nolimits_{\mathbb{Z}\left[  i\right]  }\left(
 0,\beta\right)  $ (since $\beta\mid0$ and $\beta\mid\beta$) and $\beta
-\in\operatorname*{Div}\nolimits_{\mathbb{Z}\left[  i\right]  }\left(
+\in\operatorname*{Lin}\nolimits_{\mathbb{Z}\left[  i\right]  }\left(
 0,\beta\right)  $ (since $\beta=0\cdot0+1\cdot\beta$), we obtain $\beta
 \in\operatorname*{Div}\nolimits_{\mathbb{Z}\left[  i\right]  }\left(
 0,\beta\right)  \cap\operatorname*{Lin}\nolimits_{\mathbb{Z}\left[  i\right]
@@ -24472,7 +24476,7 @@ One such pair is provided by Theorem \ref{thm.Z[i].prime.1mod4} \textbf{(a)}.
 Let us call it $\left(  a,b\right)  $. To get the other $7$, we notice that it
 must satisfy $a\neq0$ (since $p$ is not a perfect square) and $b\neq0$ (for
 the same reason) and $a\neq b$ (since $p$ is not $2n^{2}$ for any
-$n\in\mathbb{Z}$). Thus, the $8$ pairs%
+$n\in\mathbb{Z}$) and $a\neq-b$ (for the same reason). Thus, the $8$ pairs%
 \begin{align*}
 &  \left(  a,b\right)  ,\ \ \ \ \ \ \ \ \ \ \left(  b,a\right)
 ,\ \ \ \ \ \ \ \ \ \ \left(  a,-b\right)  ,\ \ \ \ \ \ \ \ \ \ \left(
@@ -25258,8 +25262,8 @@ n\right)  +1\right)  =4\cdot\prod_{\substack{p\text{ prime;}\\p\equiv
 1\operatorname{mod}4}}\left(  v_{p}\left(  n\right)  +1\right)  .
 \end{align*}
 (The last equality sign is a consequence of the fact that $p_{1},p_{2}%
-,\ldots,p_{h}$ are distinct primes of Type 1, and that all other primes
-$p\notin\left\{  p_{1},p_{2},\ldots,p_{h}\right\}  $ of Type 1 satisfy
+,\ldots,p_{k}$ are distinct primes of Type 1, and that all other primes
+$p\notin\left\{  p_{1},p_{2},\ldots,p_{k}\right\}  $ of Type 1 satisfy
 $v_{p}\left(  n\right)  =0$.) This proves Theorem \ref{thm.Z[i].count-xx+yy}
 \textbf{(b)}.
 \end{proof}
@@ -25288,8 +25292,8 @@ Each Gaussian prime is unit-equivalent to one of the Gaussian primes in this lis
 \end{theorem}
 
 \begin{proof}
-See \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw5s.pdf}{homework set
-\#5} exercise 3.
+See \href{https://darijgrinberg.gitlab.io/t/19s/hw5s.pdf}{homework set \#5}
+exercise 3.
 \end{proof}
 
 \subsection{Brief survey of similar number systems}
@@ -25343,20 +25347,21 @@ shorthand for \textquotedblleft$p\equiv1\operatorname{mod}8$ or $p\equiv
 \mathbb{Z}$ ?
 
 The logical continuation of the above pattern would be \textquotedblleft when
-$p=3$ or $p\equiv1\operatorname{mod}3$\textquotedblright, since these are the
-cases when there is an integer $u$ satisfying $u^{2}\equiv-3\operatorname{mod}%
-p$. And that is indeed true, but the proof is more complicated. Indeed, the
-\textquotedblleft$3$-Gaussian integers\textquotedblright\ no longer have
-division with remainder, as $\operatorname*{N}\left(  \rho\right)
-\leq\operatorname*{N}\left(  \beta\right)  /2$ turns into $\operatorname*{N}%
-\left(  \rho\right)  \leq\operatorname*{N}\left(  \beta\right)  $ which is not
-a strict inequality. Nevertheless we can prove our guess with more complicated
-reasoning: We need to use not $\mathbb{Z}\left[  \sqrt{-3}\right]  $ but
-rather \href{https://en.wikipedia.org/wiki/Eisenstein_integer}{the
-\textit{Eisenstein integers}} $a+b\omega$ with $a,b\in\mathbb{Z}$ and
-$\omega=\dfrac{-1+i\sqrt{3}}{2}$. These are best understood as pairs $\left(
-a,b\right)  \in\mathbb{Z}^{2}$ with addition and subtraction defined entrywise
-and multiplication defined by%
+$p=2$ or $p=3$ or $p\equiv1\operatorname{mod}3$\textquotedblright, since these
+are the cases when there is an integer $u$ satisfying $u^{2}\equiv
+-3\operatorname{mod}p$. And this is indeed true except for the case $p=2$. The
+proof is more complicated. Indeed, the \textquotedblleft$3$-Gaussian
+integers\textquotedblright\ no longer have division with remainder, as
+$\operatorname*{N}\left(  \rho\right)  \leq\operatorname*{N}\left(
+\beta\right)  /2$ turns into $\operatorname*{N}\left(  \rho\right)
+\leq\operatorname*{N}\left(  \beta\right)  $ which is not a strict inequality.
+Nevertheless we can prove our guess with more complicated reasoning: We need
+to use not $\mathbb{Z}\left[  \sqrt{-3}\right]  $ but rather
+\href{https://en.wikipedia.org/wiki/Eisenstein_integer}{the \textit{Eisenstein
+integers}} $a+b\omega$ with $a,b\in\mathbb{Z}$ and $\omega=\dfrac{-1+i\sqrt
+{3}}{2}$. These are best understood as pairs $\left(  a,b\right)
+\in\mathbb{Z}^{2}$ with addition and subtraction defined entrywise and
+multiplication defined by%
 \[
 \left(  a,b\right)  \left(  c,d\right)  =\left(  ac-bd,ad+bc-bd\right)  .
 \]
@@ -25382,7 +25387,7 @@ Our guess, by following the above pattern, would be \textquotedblleft when
 $p=2$ or $p=5$ or $p\equiv1,3,7,9\operatorname{mod}20$\textquotedblright,
 since these are the cases when there is an integer $u$ satisfying $u^{2}%
 \equiv-5\operatorname{mod}p$. But this is not true anymore. The right answer
-is \textquotedblleft when $p=2$ or $p=5$ or $p\equiv1,9\operatorname{mod}%
+is \textquotedblleft when $p=5$ or $p\equiv1,9\operatorname{mod}%
 20$\textquotedblright. And unsurprisingly, $\mathbb{Z}\left[  \sqrt
 {-5}\right]  $ does not have division with remainder.
 
@@ -25396,8 +25401,8 @@ and touches on a surprising number of different fields of mathematics
 appropriate analogue of $\mathbb{Z}\left[  i\right]  $ tailored to this
 question is $\mathbb{Z}\left[  \sqrt{n}\right]  $, which however behaves much
 differently, since $\sqrt{n}$ is real. For example, as you saw on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw4s.pdf}{homework set \#4}
-(in the Remark after Exercise 4), there are infinitely many units in
+\href{https://darijgrinberg.gitlab.io/t/19s/hw4s.pdf}{homework set \#4} (in
+the Remark after Exercise 4), there are infinitely many units in
 $\mathbb{Z}\left[  \sqrt{2}\right]  $; the same is true for each
 $\mathbb{Z}\left[  \sqrt{n}\right]  $ with $n>1$ and $n$ not being a perfect
 square (but this is much harder to prove).
@@ -25420,9 +25425,9 @@ document viewer evince prints N*N copies of a PDF file when N copies
 requested. As a workaround, use Adobe Reader acroread for printing multiple
 copies of PDF documents, or use the fact that every natural number is a sum of
 at most four squares.}\textquotedblright} This is easier to show, and there is
-even a formula for the number of representations: it is $8\sum
-_{\substack{d\mid n;\\4\nmid d}}d$. The existence part can be proven using
-\textquotedblleft Hurwitz integers\textquotedblright, which are certain quaternions.
+even a formula for the number of (ordered) representations when $n>0$: it is
+$8\sum_{\substack{d\mid n;\\4\nmid d}}d$. The existence part can be proven
+using \textquotedblleft Hurwitz integers\textquotedblright, which are certain quaternions.
 \end{itemize}
 
 \begin{teachingnote}
@@ -25450,19 +25455,19 @@ the above chapters:
 \item $\mathbb{Z}\left[  i\right]  $ (the Gaussian integers);
 
 \item $\mathbb{D}$ (the dual numbers -- see
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw4s.pdf}{homework set \#4}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw4s.pdf}{homework set \#4}
 exercise 3);
 
 \item $\mathbb{Z}\left[  \sqrt{2}\right]  =\left\{  a+b\sqrt{2}\ \mid
 \ a,b\in\mathbb{Z}\right\}  $ (see
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw4s.pdf}{homework set \#4}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw4s.pdf}{homework set \#4}
 exercise 4);
 
 \item $\mathbb{Z}\left[  \omega\right]  =\left\{  a+b\omega\ \mid
 \ a,b\in\mathbb{Z}\right\}  $ (the Eisenstein integers);
 
 \item $\mathbb{Z}\left[  \sqrt{-3}\right]  $ (see
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw5s.pdf}{homework set \#5}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw5s.pdf}{homework set \#5}
 exercise 6).
 \end{itemize}
 
@@ -25589,7 +25594,7 @@ automatically has a subtraction operation: Namely, for any $a,b\in\mathbb{K}$,
 we can define $a-b$ to be $a+b^{\prime}$, where $b^{\prime}$ is the additive
 inverse of $b$. (We will later see that this operation is well-defined
 (Definition \ref{def.rings.inv-add-a}) and satisfies the rules you would
-expect (Definition \ref{prop.rings.inv-add.rules}).)
+expect (Proposition \ref{prop.rings.inv-add.rules}).)
 
 \item Some of the ring axioms we required in Definition \ref{def.rings.ring}
 are redundant, i.e., they follow from other ring axioms. (For example,
@@ -25636,7 +25641,7 @@ we call \textquotedblleft ring\textquotedblright.)
 
 The variant of the notion of rings in which the element $1$ is not required is
 most commonly called a \textit{nonunital ring}; it appears in Exercises 1 and
-2 of \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/mt3s.pdf}{midterm \#3}.
+2 of \href{https://darijgrinberg.gitlab.io/t/19s/mt3s.pdf}{midterm \#3}.
 \end{itemize}
 
 \subsection{\label{sect.ring.exa}Examples of rings}
@@ -25793,7 +25798,7 @@ data $+,\cdot,0,1$ of the ring $\mathbb{Z}$ become the data
 $+,\widetilde{\times},0_{\mathbb{Z}^{\prime}},1_{\mathbb{Z}^{\prime}}$ of the
 ring $\mathbb{Z}^{\prime}$. We will later call bijections like $\varphi$
 \textquotedblleft ring isomorphisms\textquotedblright. (See Definition
-\ref{def.riiso.riiso} for the definition of a ring homomorphism.)
+\ref{def.riiso.riiso} for the definition of a ring isomorphism.)
 
 \item Recall: If $A$ and $B$ are two sets, then
 \[
@@ -25879,9 +25884,11 @@ $\left(
 \right)  $ as $1$) is a ring, but \textbf{not} a commutative ring. Indeed, the
 ring axioms are true (this is known from linear algebra), but commutativity of
 multiplication is not (the product $AB$ of two $2\times2$-matrices $A$ and $B$
-is not always equal to $BA$). The same applies to $n\times n$-matrices for
-arbitrary $n\in\mathbb{N}$. (We will see this in Corollary
-\ref{cor.matrix.ring} below, in greater generality.)
+is not always equal to $BA$).
+
+More generally: The $n\times n$-matrices with rational entries form a ring for
+every $n\in\mathbb{N}$, and this ring is noncommutative for $n\geq2$. (We will
+see this in Corollary \ref{cor.matrix.ring} below, in even greater generality.)
 
 \item If you like the empty set, you will enjoy the \textit{zero ring}. This
 is the one-element set $\left\{  0\right\}  $, endowed with the only possible
@@ -25946,8 +25953,8 @@ $A\cap A=A$, which means (in the language of ring operations) that its square
 is itself. Thus, $\mathcal{P}\left(  S\right)  $ is what is called a
 \textit{\href{https://en.wikipedia.org/wiki/Boolean_ring}{\textit{Boolean
 ring}}}. (See Exercise 2 on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/mt2s.pdf}{midterm \#2} for
-the precise definition and a few properties of Boolean rings.)
+\href{https://darijgrinberg.gitlab.io/t/19s/mt2s.pdf}{midterm \#2} for the
+precise definition and a few properties of Boolean rings.)
 \end{itemize}
 
 Let us now see some non-examples -- i.e., examples of things that are not rings:
@@ -26003,7 +26010,7 @@ fact, this multiplication is not a binary operation on this set, because the
 product of $\sqrt[3]{2}$ and $\sqrt[3]{2}$ is not an element of this set.
 
 However, the larger set $\left\{  a+b\sqrt[3]{2}+c\left(  \sqrt[3]{2}\right)
-^{2}\ \mid\ a,b\in\mathbb{Z}\right\}  $ is a ring (endowed with the usual
+^{2}\ \mid\ a,b,c\in\mathbb{Z}\right\}  $ is a ring (endowed with the usual
 addition, the usual multiplication, the usual $0$ and the usual $1$). (Check this!)
 
 \item For each $a,b\in\mathbb{R}$, we let $A_{a,b}$ be the function%
@@ -26018,7 +26025,8 @@ more restrictive class of functions). Let $\operatorname*{ALF}$ be the set of
 these affine-linear functions $A_{a,b}$ for all $a,b\in\mathbb{R}$.
 
 We can define a pointwise addition $+$ on $\operatorname*{ALF}$; that is, for
-any $f,g\in A_{a,b}$, we define a function $f+g\in A_{a,b}$ by%
+any $f,g\in\operatorname*{ALF}$, we define a function $f+g\in
+\operatorname*{ALF}$ by%
 \[
 \left(  f+g\right)  \left(  x\right)  =f\left(  x\right)  +g\left(  x\right)
 \ \ \ \ \ \ \ \ \ \ \text{for all }x\in\mathbb{R}.
@@ -26664,7 +26672,7 @@ ab-ac  &  =ab+\underbrace{\left(  -\left(  ac\right)  \right)  }_{=a\left(
 \\
 &  =a\left(  b-c\right)  .
 \end{align*}
-Thus, $a\left(  b-c\right)  =ab-ac$. A similar argument show that $\left(
+Thus, $a\left(  b-c\right)  =ab-ac$. A similar argument shows that $\left(
 a-b\right)  c=ac-bc$. This proves Proposition \ref{prop.rings.inv-add.rules}
 \textbf{(h)}.
 
@@ -26779,11 +26787,11 @@ numbers, and replace every appearance of $\mathbb{A}$ in that proof by
 $\mathbb{K}$.)
 
 \textbf{(b)} This follows from Exercise 4 \textbf{(b)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}
 (applied to the set $S=\mathbb{K}$, the binary operation $\cdot=\ast$, and the
 neutral element $e=1$).\ \ \ \ \footnote{To be fully honest, we are skipping
 over a little subtlety here. Exercise 4 \textbf{(b)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}
 (applied to $S=\mathbb{K}$, $\cdot=\ast$ and $e=1$) does indeed show that%
 \[
 a_{1}a_{2}\cdots a_{k}=\left(  a_{1}a_{2}\cdots a_{i}\right)  \left(
@@ -26826,8 +26834,8 @@ $a_{1}a_{2}\cdots a_{k}$ (namely, the value $1$).
 \par
 \item When $k=1$, the two definitions also yield the same value for
 $a_{1}a_{2}\cdots a_{k}$ (indeed, the definition from Exercise 4 \textbf{(b)}
-on \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set
-\#0} defines $a_{1}a_{2}\cdots a_{k}$ to be $a_{1}$ in this case, whereas the
+on \href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}
+defines $a_{1}a_{2}\cdots a_{k}$ to be $a_{1}$ in this case, whereas the
 definition we gave in Theorem \ref{thm.rings.prod.wd} \textbf{(b)} defines it
 to be%
 \begin{align*}
@@ -26848,8 +26856,8 @@ a_{k-1}$.)
 \end{itemize}
 \par
 Thus, Exercise 4 \textbf{(b)} on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}
-can indeed be applied to our definition of $a_{1}a_{2}\cdots a_{k}$, and as a
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0} can
+indeed be applied to our definition of $a_{1}a_{2}\cdots a_{k}$, and as a
 result, Theorem \ref{thm.rings.prod.wd} \textbf{(b)} follows.}
 
 (Alternatively, you can find proofs in various texts on algebra, such as
@@ -27182,11 +27190,11 @@ induction step. Hence, the induction proof of
 in the induction step in order to move powers of $a$ past powers of $b$).
 
 \textbf{(d)} For $\mathbb{K}=\mathbb{Q}$, this was proven in Exercise 1 on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.
-The proof in the case of general rings $\mathbb{K}$ is
-analogous\footnote{There is only one minor complication: We need to justify
-that $\left(  a-b\right)  a=a\left(  a-b\right)  $ (since this was used in the
-proof). Luckily, this is very easy: Just note that
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}. The
+proof in the case of general rings $\mathbb{K}$ is analogous\footnote{There is
+only one minor complication: We need to justify that $\left(  a-b\right)
+a=a\left(  a-b\right)  $ (since this was used in the proof). Luckily, this is
+very easy: Just note that
 \[
 \left(  a-b\right)  a=aa-\underbrace{ba}_{=ab}=aa-ab=a\left(  a-b\right)  .
 \]
@@ -28694,17 +28702,17 @@ ring} over $\mathbb{K}$.
 \end{teachingnote}
 
 So we know that $\mathbb{K}^{n\times n}$ is a ring whenever $n\in\mathbb{N}$.
-Hence, Proposition \ref{thm.rings.sum.wd} shows that we can define finite sums
-and finite products in $\mathbb{K}^{n\times n}$ (but finite products need to
-have the order of their factors specified: i.e., we can make sense of
-\textquotedblleft$A_{1}A_{2}\cdots A_{k}$\textquotedblright\ but not of
-\textquotedblleft$\prod_{s\in S}A_{s}$\textquotedblright). These also make
-sense for non-square matrices whenever \textquotedblleft their sizes
-match\textquotedblright:\ e.g., you can define a sum of finitely many $n\times
-m$-matrices, and a product $A_{1}A_{2}\cdots A_{k}$ where each $A_{i}$ is an
-$n_{i}\times n_{i+1}$-matrix (for any $n_{1},n_{2},\ldots,n_{k+1}\in
-\mathbb{N}$). Standard rules for sums and products hold, at least to the
-extent they don't rely on commutativity of multiplication.
+Hence, Theorem \ref{thm.rings.sum.wd} and Theorem \ref{thm.rings.prod.wd}
+\textbf{(b)} show that we can define finite sums and finite products in
+$\mathbb{K}^{n\times n}$ (but finite products need to have the order of their
+factors specified: i.e., we can make sense of \textquotedblleft$A_{1}%
+A_{2}\cdots A_{k}$\textquotedblright\ but not of \textquotedblleft$\prod_{s\in
+S}A_{s}$\textquotedblright). These also make sense for non-square matrices
+whenever \textquotedblleft their sizes match\textquotedblright:\ e.g., you can
+define a sum of finitely many $n\times m$-matrices, and a product $A_{1}%
+A_{2}\cdots A_{k}$ where each $A_{i}$ is an $n_{i}\times n_{i+1}$-matrix (for
+any $n_{1},n_{2},\ldots,n_{k+1}\in\mathbb{N}$). Standard rules for sums and
+products hold, at least to the extent they don't rely on commutativity of multiplication.
 
 But $\mathbb{K}^{n\times n}$ is not the only ring we can make out of matrices.
 In fact, $\mathbb{K}^{n\times n}$ is full of interesting subrings, which are
@@ -29367,8 +29375,7 @@ $g\circ f:\mathbb{K}\rightarrow\mathbb{M}$ is also a ring homomorphism.
 
 \begin{proof}
 [Proof of Proposition \ref{prop.riho.compose}.]This is exercise 4 \textbf{(a)}
-on \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw6s.pdf}{homework set
-\#6}.
+on \href{https://darijgrinberg.gitlab.io/t/19s/hw6s.pdf}{homework set \#6}.
 \end{proof}
 
 \subsection{\label{sect.ring.riiso}Ring isomorphisms}
@@ -29731,7 +29738,7 @@ a^{\prime}, b^{\prime}\in\mathbb{K} .
 So we transport our two elements $a,b$ of $\mathbb{L}$ to $\mathbb{K}$ (by our
 \textquotedblleft railway system\textquotedblright\ -- specifically, using the
 map $f^{-1}$), in order to be able to apply
-\eqref{pf.prop.riiso.fieldfield.a.idea.1} to them. The result are the two
+\eqref{pf.prop.riiso.fieldfield.a.idea.1} to them. The results are the two
 elements $f^{-1}\left(  a\right)  ,f^{-1}\left(  b\right)  $ of $\mathbb{K}$.
 Applying the identity \eqref{pf.prop.riiso.fieldfield.a.idea.1} to $a^{\prime
 }=f^{-1}\left(  a\right)  $ and $b^{\prime}=f^{-1}\left(  b\right)  $, we
@@ -30151,8 +30158,8 @@ Let $A$ be the $2\times2$-matrix $\left(
 \end{array}
 \right)  \in\mathbb{Z}^{2\times2}$.
 
-On \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/mt2s.pdf}{midterm \#2}
-exercise 5, you have encountered the ring%
+On \href{https://darijgrinberg.gitlab.io/t/19s/mt2s.pdf}{midterm \#2} exercise
+5, you have encountered the ring%
 \[
 \mathcal{F}=\left\{  aA+bI_{2}\ \mid\ a,b\in\mathbb{Z}\right\}  =\left\{
 \left(
@@ -30165,8 +30172,8 @@ a & a+b
 \]
 This is a subring of the matrix ring $\mathbb{Z}^{2\times2}$.
 
-On \href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw5s.pdf}{homework set
-\#5} exercise 5, you have encountered the ring%
+On \href{https://darijgrinberg.gitlab.io/t/19s/hw5s.pdf}{homework set \#5}
+exercise 5, you have encountered the ring%
 \[
 \mathbb{Z}\left[  \phi\right]  =\left\{  a+b\phi\ \mid\ a,b\in\mathbb{Z}%
 \right\}  ,
@@ -30786,7 +30793,7 @@ Adding together the three equations, we get $0=1$ (since $1+1=0$ and $1+1+1=1$
 in $\mathbb{Z}/2$), which is absurd. So the system has no solution.
 
 \textbf{Upshot:} We can do linear algebra over any field more or less in the
-same as we did over real/complex numbers. But the result may depend on the field.
+same way as we did over real/complex numbers. But the result may depend on the field.
 
 Let me recall a couple theorems from linear algebra that hold (with the same
 proofs) over any field:
@@ -30877,7 +30884,7 @@ rank of a matrix are preserved under row operations. This is well-known and
 simple. (See, e.g., \cite[Lemma 9.15]{Strickland} or \cite[Proposition
 8.13]{GalQua18} for a proof that the row space is preserved under row
 operations. The fact that the kernel and the rank are preserved under row
-operations is showed in \cite[proof of Proposition 8.13]{GalQua18} as well.)
+operations is shown in \cite[proof of Proposition 8.13]{GalQua18} as well.)
 
 \textbf{(c)} See \cite[Method 6.9]{Strickland} or \cite[Example before
 Proposition 1.26]{Knapp1} or \cite[\S 8.11]{GalQua18}.
@@ -30914,7 +30921,7 @@ For example, \href{https://en.wikipedia.org/wiki/Hill_cipher}{the \textit{Hill
 cipher}} lets you encrypt a word using a $3\times3$-matrix over $\mathbb{Z}%
 /26$ as a key. The idea is simple: You split the word into $3$-letter chunks;
 you turn each chunk into a column vector in $\left(  \mathbb{Z}/26\right)
-^{3\times1}$; and you multiply each of these columns vectors by your key
+^{3\times1}$; and you multiply each of these column vectors by your key
 matrix. To decrypt, you would have to invert the key matrix.
 
 So we want to know how to invert a matrix over $\mathbb{Z}/26$.
@@ -31051,9 +31058,9 @@ sense, but rather something loosely resembling it.
 
 For details, look up
 \href{https://en.wikipedia.org/wiki/Smith_normal_form}{the \textit{Smith
-normal form}} (e.g., in \cite[\S 113]{Elman18}). Note that for $n=0$, we have
-$\mathbb{Z}/n\cong\mathbb{Z}$ (as rings), so this applies to matrices with
-integer entries.
+normal form}} (e.g., in \cite[\S 43 and Appendix D]{Elman18}). Note that for
+$n=0$, we have $\mathbb{Z}/n\cong\mathbb{Z}$ (as rings), so this applies to
+matrices with integer entries.
 
 \begin{teachingnote}
 \textbf{2019-04-12 lecture}
@@ -31732,7 +31739,7 @@ Then, $d\in\operatorname*{Row}A$.
 
 Note that Corollary \ref{cor.laf.lights-out-diag} brutally fails over fields
 different from $\mathbb{Z}/2$. For example, if we allow $A$ to be a matrix in
-$\mathbb{Z}^{n\times n}$ instead, then $A=\left(
+$\mathbb{Q}^{n\times n}$ instead, then $A=\left(
 \begin{array}
 [c]{cc}%
 1 & -1\\
@@ -32074,10 +32081,10 @@ since $\dfrac{1}{2}\cdot\dfrac{1}{2}=\dfrac{1}{4}\notin\dfrac{1}{2}\mathbb{Z}$.
 Quite a few, it turns out. Here is a more exotic one: Let us call an integer
 $n$ \textit{squarefree} if it is not divisible by any perfect square other
 than $1$. It is easy to see that an integer $n$ is squarefree if and only if
-$n$ is a product of \textbf{distinct} primes (or, equivalently, $v_{p}\left(
-n\right)  \leq1$ for each prime $p$). Thus, the squarefree integers are
-$1,2,3,5,6,7,10,11,13,\ldots$ and their negatives. Now, let $\mathbb{Q}%
-_{\operatorname*{sqf}}$ be the subset%
+$\left| n\right| $ is a product of \textbf{distinct} primes (or, equivalently,
+$v_{p}\left(  n\right)  \leq1$ for each prime $p$). Thus, the squarefree
+integers are $1,2,3,5,6,7,10,11,13,\ldots$ and their negatives. Now, let
+$\mathbb{Q}_{\operatorname*{sqf}}$ be the subset%
 \[
 \left\{  \dfrac{a}{b}\ \mid\ a,b\in\mathbb{Z}\text{ with }b\text{
 squarefree}\right\}
@@ -33072,8 +33079,8 @@ Proposition \ref{prop.module.f-pres-lc} \textbf{(a)}).
 
 \begin{lemma}
 \label{lem.module.f=g.ej-suff}Let $m\in\mathbb{N}$, and let $N$ be a
-$\mathbb{K}$-module. For each $j\in\left\{  1,2,\ldots,m\right\}  $, we let
-define a column vector $e_{j}\in\mathbb{K}^{m\times1}$ as in Definition
+$\mathbb{K}$-module. For each $j\in\left\{  1,2,\ldots,m\right\}  $, we define
+a column vector $e_{j}\in\mathbb{K}^{m\times1}$ as in Definition
 \ref{def.module.ej}.
 
 Let $f,g:\mathbb{K}^{m\times1}\rightarrow N$ be two $\mathbb{K}$-linear maps.
@@ -33162,7 +33169,7 @@ We are now ready to prove Proposition \ref{prop.module.f=LA}:
 homomorphism from $\mathbb{K}^{m\times1}$ to $\mathbb{K}^{n\times1}$. We must
 prove that $f=L_{A}$ for a unique $A\in\mathbb{K}^{n\times m}$.
 
-For each $j\in\left\{  1,2,\ldots,m\right\}  $, we let define a column vector
+For each $j\in\left\{  1,2,\ldots,m\right\}  $, we define a column vector
 $e_{j}\in\mathbb{K}^{m\times1}$ as in Definition \ref{def.module.ej}.
 
 Now, let $F$ be the $n\times m$-matrix whose columns are the $m$ column
@@ -34323,7 +34330,7 @@ In other words, there is at most one such $k$-tuple. In other words, $v$ can
 be written in the form (\ref{eq.def.module.lincomb.a.lc}) in at most one way.
 Thus, $v$ can be \textbf{uniquely} written in the form
 (\ref{eq.def.module.lincomb.a.lc}) (because we have previously shown that $v$
-can be written in this from). This proves the \textquotedblleft%
+can be written in this form). This proves the \textquotedblleft%
 $\Longrightarrow$\textquotedblright\ direction of Proposition
 \ref{prop.module.basis-unique}.
 
@@ -34765,7 +34772,7 @@ $\mathbb{K}$-module!).
 [Proof of Proposition \ref{prop.ring.ideal.commutative-submod}.]LTTR.
 \end{proof}
 
-Now, we can state an analogue of Proposition \ref{prop.modhom.ker} is the following:
+Now, we can state the following analogue of Proposition \ref{prop.modhom.ker}:
 
 \begin{proposition}
 \label{prop.rihom.ker} Let $\mathbb{K}$ and $\mathbb{L}$ be two rings. Let
@@ -34792,7 +34799,7 @@ under $f$}, and is written $f^{-1}\left(  V\right)  $.
 
 So the kernel of a ring homomorphism is always an ideal. (And conversely,
 every ideal can be written as the kernel of a ring homomorphism; this will
-follow from Proposition \ref{thm.quot.ring/ideal.wd} \textbf{(g)} further below.)
+follow from Theorem \ref{thm.quot.ring/ideal.wd} \textbf{(g)} further below.)
 
 Kernels can also help in checking whether a ring homomorphism or a module
 homomorphism is injective. To wit, for ring homomorphisms, the following
@@ -35451,7 +35458,7 @@ Let $n\in\mathbb{N}$. Consider the two equalities%
 \cdot\underbrace{\left(  \left[  x^{n-i}\right]  \left(  \mathbf{bc}\right)
 \right)  }_{\substack{=\sum_{j=0}^{n-i}\left(  \left[  x^{n-i-j}\right]
 \mathbf{b}\right)  \cdot\left(  \left[  x^{j}\right]  \mathbf{c}\right)
-\\\text{(by (\ref{eq.pol.fps-mul.5}), applied to }n-j\text{, }\mathbf{b}\text{
+\\\text{(by (\ref{eq.pol.fps-mul.5}), applied to }n-i\text{, }\mathbf{b}\text{
 and }\mathbf{c}\\\text{instead of }n\text{, }\mathbf{a}\text{ and }%
 \mathbf{b}\text{)}}}\\
 &  \ \ \ \ \ \ \ \ \ \ \left(  \text{by (\ref{eq.pol.fps-mul.1}), applied to
@@ -35695,10 +35702,11 @@ summable, then the equality%
 \sum_{i\in I}\sum_{j\in J}\mathbf{a}_{i,j}=\sum_{j\in J}\sum_{i\in
 I}\mathbf{a}_{i,j} \label{eq.prop.pol.summable.rules.fubini-LR}%
 \end{equation}
-\textbf{may be false}. For an example where it is false, consider the family
-$\left(  \mathbf{a}_{i,j}\right)  _{\left(  i,j\right)  \in I\times J}$ with
-$I=\left\{  1,2,3,\ldots\right\}  $ and $J=\left\{  1,2,3,\ldots\right\}  $
-and $\mathbf{a}_{i,j}$ given by the following table:%
+\textbf{may be false}. Here is an example. Let us assume that $1 \neq0$ in
+$\mathbb{K}$, and consider the family $\left(  \mathbf{a}_{i,j}\right)
+_{\left(  i,j\right)  \in I\times J}$ with $I=\left\{  1,2,3,\ldots\right\}  $
+and $J=\left\{  1,2,3,\ldots\right\}  $ and $\mathbf{a}_{i,j}$ given by the
+following table:%
 \[%
 \begin{tabular}
 [c]{|c||c|c|c|c|c|c|}\hline
@@ -37083,8 +37091,9 @@ that $\left(  a_{0},a_{1},a_{2},\ldots\right)  =\underline{0}=\left(
 \text{empty sum}\right)  $).
 
 \begin{proof}
-[Proof of Theorem \ref{thm.pol.pol-as-sum}.]We have $\left(  a_{0},a_{1}%
-,a_{2},\ldots\right)  \in\mathbb{K}\left[  x\right]  _{\leq n}$. Equivalently,%
+[Proof of Theorem \ref{thm.pol.pol-as-sum}.]The case $n<0$ was handled above,
+so assume that $n\geq0$. We have $\left(  a_{0},a_{1},a_{2},\ldots\right)
+\in\mathbb{K}\left[  x\right]  _{\leq n}$. Equivalently,%
 \begin{equation}
 a_{k}=0\ \ \ \ \ \ \ \ \ \ \text{for all }k>n \label{pf.thm.pol.pol-as-sum.=0}%
 \end{equation}
@@ -39418,7 +39427,7 @@ $\mathbf{a},\mathbf{b}\in\mathbb{\mathbb{K}}\left[  x\right]  $.
 \noindent Indeed, these four claims are the axioms in the definition of a ring homomorphism.
 
 In order to prove that $\operatorname*{ev}\nolimits_{u}$ is a $\mathbb{K}%
-$-module homomorphism, we must prove the following four claims:
+$-module homomorphism, we must prove the following three claims:
 
 \begin{statement}
 \textit{Claim 5:} We have $\operatorname*{ev}\nolimits_{u}\left(
@@ -40276,7 +40285,7 @@ Corollary \ref{cor.pol.id.n+1} shows that for any $n\in\mathbb{N}$, a
 polynomial of degree $\leq n$ over a field $\mathbb{K}$ is uniquely determined
 by its values on any $n+1$ (given) distinct elements of $\mathbb{K}$. There is
 a matching existence claim to this uniqueness claim: To any choice of values
-at any $n+1$ given distinct elements of $\mathbb{K}$, you can find excatly one
+at any $n+1$ given distinct elements of $\mathbb{K}$, you can find exactly one
 polynomial of degree $\leq n$ over $\mathbb{K}$ that takes these values at
 these elements. This polynomial can even be determined explicitly, as the
 following theorem shows:
@@ -40486,7 +40495,8 @@ to distribute is a bitstring of length $N$. As in Remark
 \ref{rmk.finfield.shamir1}, we pick a prime $p$ such that both $p\geq2^{N}$
 and $p>n$, and we encode $\mathbf{a}$ as a residue class $\alpha\in
 \mathbb{Z}/p$. Pick $k-1$ uniformly random elements $\beta_{1},\beta
-_{2},\ldots,\beta_{k-1}$ of $\mathbb{Z}/p$, and define the polynomial%
+_{2},\ldots,\beta_{k-1}$ of $\mathbb{Z}/p$ (independently of each other and of
+the secret), and define the polynomial%
 \[
 \mathbf{f}=\beta_{k-1}x^{k-1}+\beta_{k-2}x^{k-2}+\cdots+\beta_{1}x^{1}%
 +\alpha\in\left(  \mathbb{Z}/p\right)  \left[  x\right]  _{\leq k-1}.
@@ -40499,15 +40509,43 @@ values of $\mathbf{f}$ at $k$ distinct elements of $\mathbb{Z}/p$%
 \ \ \ \ \footnote{Here we are using the fact that the elements $\left[
 1\right]  _{p},\left[  2\right]  _{p},\ldots,\left[  n\right]  _{p}$ of
 $\mathbb{Z}/p$ are distinct (since $p>n$).}), whereas $k-1$ of the $n$ people
-cannot gain any knowledge about the secret $\mathbf{a}$ (since they only know
+cannot glean any knowledge about the secret $\mathbf{a}$ (since they only know
 the values of $\mathbf{f}$ at $k-1$ nonzero elements of $\mathbb{Z}%
 /p$\ \ \ \ \footnote{Here we are using the fact that the elements $\left[
 1\right]  _{p},\left[  2\right]  _{p},\ldots,\left[  n\right]  _{p}$ of
 $\mathbb{Z}/p$ are nonzero (since $p>n$).}, and these values could be combined
 with any possible value at $\left[  0\right]  _{p}$ to form a valid polynomial
-in $\left(  \mathbb{Z}/p\right)  \left[  x\right]  _{\leq k-1}$). Thus, both
-Requirements 1 and 2 from Section \ref{sect.intro.shamir} are satisfied. This
-is Shamir's Secret Sharing Scheme in its final form.
+in $\left(  \mathbb{Z}/p\right)  \left[  x\right]  _{\leq k-1}$%
+\ \ \ \ \footnote{More precisely: Let $i_{1},i_{2},\ldots,i_{k-1}$ be any
+$k-1$ of the $n$ people. Assume that they are trying to reconstruct the secret
+residue class $\alpha$ from their known values $\eta_{1}=\mathbf{f}\left[
+\left[  i_{1}\right]  _{p}\right]  ,\ \eta_{2}=\mathbf{f}\left[  \left[
+i_{2}\right]  _{p}\right]  ,\ \ldots,\ \eta_{k-1}=\mathbf{f}\left[  \left[
+i_{k-1}\right]  _{p}\right]  $. But Theorem \ref{thm.pol.id.lag} (applied to
+$\mathbb{Z}/p$ and $k-1$ instead of $\mathbb{K}$ and $n$) shows that for any
+fixed residue class $\alpha\in\mathbb{Z}/p$, there is a unique polynomial
+$\mathbf{f}\in\left(  \mathbb{Z}/p\right)  \left[  x\right]  _{\leq k-1}$ that
+satisfies the $k$ equations%
+\[
+\mathbf{f}\left[  0\right]  =\alpha,\ \ \ \ \ \ \ \ \ \ \mathbf{f}\left[
+\left[  i_{1}\right]  _{p}\right]  =\eta_{1},\ \ \ \ \ \ \ \ \ \ \mathbf{f}%
+\left[  \left[  i_{2}\right]  _{p}\right]  =\eta_{2}%
+,\ \ \ \ \ \ \ \ \ \ \ldots,\ \ \ \ \ \ \ \ \ \ \mathbf{f}\left[  \left[
+i_{k-1}\right]  _{p}\right]  =\eta_{k-1}%
+\]
+(since $0,\left[  i_{1}\right]  _{p},\left[  i_{2}\right]  _{p},\ldots,\left[
+i_{k-1}\right]  _{p}$ are $k$ distinct elements of the field $\mathbb{Z}/p$).
+In other words, for any fixed residue class $\alpha\in\mathbb{Z}/p$, there is
+a unique coefficient tuple $\left(  \beta_{1},\beta_{2},\ldots,\beta
+_{k-1}\right)  \in\left(  \mathbb{Z}/p\right)  ^{k-1}$ that would produce
+their values $\eta_{1}=\mathbf{f}\left[  \left[  i_{1}\right]  _{p}\right]
+,\ \eta_{2}=\mathbf{f}\left[  \left[  i_{2}\right]  _{p}\right]
+,\ \ldots,\ \eta_{k-1}=\mathbf{f}\left[  \left[  i_{k-1}\right]  _{p}\right]
+$ under the above secret-sharing procedure. That is, the secret $\alpha$ could
+be any residue class in $\mathbb{Z}/p$ with equal probability. Therefore, the
+$k-1$ people $i_{1},i_{2},\ldots,i_{k-1}$ learn nothing about the secret.}).
+Thus, both Requirements 1 and 2 from Section \ref{sect.intro.shamir} are
+satisfied. This is Shamir's Secret Sharing Scheme in its final form.
 
 Instead of $\mathbb{Z}/p$ we could have used any finite field $\mathbb{F}$
 whose size is $\geq2^{N}$ and $>n$, but we would need to be careful, since the
@@ -40524,15 +40562,15 @@ Assume that you want to send digital data over a noisy channel (e.g., radio).
 \textquotedblleft Noisy\textquotedblright\ means that the transmission will
 introduce errors, and you expect (e.g.) that every bit you send has a small
 probability $p$ of getting corrupted on its way\footnote{\textquotedblleft
-Corrupted\textquotedblright\ means that the recepient will receive a $0$
+Corrupted\textquotedblright\ means that the recipient will receive a $0$
 instead of $1$, or a $1$ instead of a $0$. For simplicity, we assume that bits
 will not be lost, and the order in which they are received is the order in
 which they are sent (so, e.g., messenger pigeons are not the kind of channel
-we are considering).}. You want to ensure that the recepient gets the correct
+we are considering).}. You want to ensure that the recipient gets the correct
 bits that you sent him.\footnote{Another, mostly equivalent, version of this
 problem is long-term storage of data on a medium (e.g., a hard drive, a DVD,
 paper or a scroll) that gradually decays. Here, the sender is you when you are
-storing the data; the recepient is you (or whoever wants to read it) in the
+storing the data; the recipient is you (or whoever wants to read it) in the
 future. That's a noisy channel!} How can you do this?
 
 Of course, you cannot guarantee this with complete surety. But there are
@@ -40541,8 +40579,8 @@ several schemes that you can use to make it rather likely. They are called
 codes}}}.
 
 \begin{itemize}
-\item For instance, let us assume you have agreed with your recepient that you
-will be sending each bit \textbf{twice} in a row. Then, if the recepient gets
+\item For instance, let us assume you have agreed with your recipient that you
+will be sending each bit \textbf{twice} in a row. Then, if the recipient gets
 two different bits when they expect the same bit sent twice, he can
 immediately tell that a bit got corrupted on its way. He cannot tell which bit
 you meant to send him -- but at least he knows that he cannot trust the ones
@@ -40574,12 +40612,12 @@ the transmission has become a lot safer, because:
 
 \begin{itemize}
 \item If at most $2$ of the $7$ bits get corrupted along the way, the
-recepient will be able to tell that something went wrong. (In the language of
+recipient will be able to tell that something went wrong. (In the language of
 coding theory, this is saying that your code \textit{detects up to }$2$
 \textit{errors}.)
 
 \item If at most $1$ of the $7$ bits gets corrupted along the way, the
-recepient will be able to guess the bits you intended to send\footnote{without
+recipient will be able to guess the bits you intended to send\footnote{without
 having to ask you to re-send them}. (In the language of coding theory, this is
 saying that your code \textit{corrects up to }$1$ \textit{error}.)
 \end{itemize}
@@ -40592,7 +40630,7 @@ error-prone punch card readers less likely to fail.
 \item Here is yet another error-correcting code, which makes use of finite
 fields. Fix two integers $d,e\in\mathbb{N}$ such that $d<e$, as well as a
 finite field $\mathbb{K}$ and $e$ distinct elements $a_{1},a_{2},\ldots,a_{e}$
-of $\mathbb{K}$. (You have to agree on these in advance with your recepient.
+of $\mathbb{K}$. (You have to agree on these in advance with your recipient.
 Of course, the field must satisfy $\left\vert \mathbb{K}\right\vert \geq e$.)
 Now, instead of transmitting bits, you transmit elements of $\mathbb{K}$.
 (This does not require a different kind of channel; you can always, under the
@@ -40611,7 +40649,7 @@ d},
 \]
 and transmit the $e$ values $\mathbf{f}\left[  a_{1}\right]  ,\mathbf{f}%
 \left[  a_{2}\right]  ,\ldots,\mathbf{f}\left[  a_{e}\right]  $ of this
-polynomial. The recepient will then receive $e$ values of the polynomial
+polynomial. The recipient will then receive $e$ values of the polynomial
 $\mathbf{f}$. If all of these values have been transmitted correctly, then he
 will be able to pick any $d+1$ of these values\footnote{He can do this, since
 $e\geq d+1$.} and use them to reconstruct $\mathbf{f}$ (and therefore, your
@@ -40622,7 +40660,7 @@ $\mathbf{f}$ using some $d+1$ of the values, and then checking whether the
 resulting polynomial also fits the remaining $e-d-1$ values}. Thus, this code
 detects up to $e-d-1$ errors. It furthermore corrects up to $\left\lfloor
 \dfrac{e-d-1}{2}\right\rfloor $ errors (i.e., there is a way in which the
-recepient can guess your original messages, and if no more than $\left\lfloor
+recipient can guess your original messages, and if no more than $\left\lfloor
 \dfrac{e-d-1}{2}\right\rfloor $ of your $e$ values have gotten corrupted, then
 his guess will be right).
 
@@ -42104,7 +42142,7 @@ $\mathbb{L}$ and $w$). To be more specific:
 
 \begin{itemize}
 \item The proof of Theorem \ref{thm.quot.ring/w.wd} \textbf{(a)} is analogous
-to the proof of Proposition \ref{thm.eqrel.Z/n.op.wd} and Proposition
+to the proof of Theorem \ref{thm.eqrel.Z/n.op.wd} and Proposition
 \ref{prop.eqrel.Z/n.scaling.wd} \textbf{(a)}.
 
 \item The proof of Theorem \ref{thm.quot.ring/w.wd} \textbf{(b)} boils down to
@@ -42404,7 +42442,7 @@ _{\mathbf{b}}%
 \]
 (since $\mu_{0}x^{0}+\mu_{1}x^{1}+\cdots+\mu_{m-1}x^{m-1}=\mathbf{m}$). In
 other words, $\mathbf{a}\equiv\mathbf{m}\operatorname{mod}\mathbf{b}$. In
-other words, $\mathbf{b}\mid\mathbf{a}-\mathbf{m}.$In other words, there
+other words, $\mathbf{b}\mid\mathbf{a}-\mathbf{m}$. In other words, there
 exists a polynomial $\mathbf{c}\in\mathbb{K}\left[  x\right]  $ such that
 $\mathbf{a}-\mathbf{m}=\mathbf{bc}$. Consider this $\mathbf{c}$. From
 $\mathbf{a}-\mathbf{m}=\mathbf{bc}$, we obtain $\mathbf{a}=\mathbf{m}%
@@ -42558,7 +42596,7 @@ x^{2}+1\right)  $ (as rings).
 
 \begin{example}
 Recall the dual numbers $\mathbb{D}$ from
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw4s.pdf}{homework set \#4}
+\href{https://darijgrinberg.gitlab.io/t/19s/hw4s.pdf}{homework set \#4}
 exercise 3. Each dual number has the form $\left(  a,b\right)  =a+b\varepsilon
 $ for a unique pair $\left(  a,b\right)  $ of real numbers, and the
 multiplication of $\mathbb{D}$ satisfies $\varepsilon^{2}=0$.
@@ -42596,13 +42634,13 @@ isomorphic to
 
 \begin{example}
 Let $m\in\mathbb{Z}$ be nonzero. On
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/mt2s.pdf}{midterm \#2}
-exercise 1, we defined $R_{m}$ to be the set of all $m$-integers (= rational
-numbers that can be turned into integers by multiplying with $m$ often
-enough). We proved that $R_{m}$ is a ring. Each element of $R_{m}$ can be
-written in the form $\dfrac{a}{m^{k}}$ for some $a\in\mathbb{Z}$ and some
-$k\in\mathbb{N}$ (but these $a$ and $k$ are not unique, since $\dfrac{a}%
-{m^{k}}=\dfrac{am}{m^{k+1}}=\dfrac{am^{2}}{m^{k+2}}=\cdots$).
+\href{https://darijgrinberg.gitlab.io/t/19s/mt2s.pdf}{midterm \#2} exercise 1,
+we defined $R_{m}$ to be the set of all $m$-integers (= rational numbers that
+can be turned into integers by multiplying with $m$ often enough). We proved
+that $R_{m}$ is a ring. Each element of $R_{m}$ can be written in the form
+$\dfrac{a}{m^{k}}$ for some $a\in\mathbb{Z}$ and some $k\in\mathbb{N}$ (but
+these $a$ and $k$ are not unique, since $\dfrac{a}{m^{k}}=\dfrac{am}{m^{k+1}%
+}=\dfrac{am^{2}}{m^{k+2}}=\cdots$).
 
 This ring $R_{m}$ is isomorphic to the ring $\mathbb{Z}\left[  x\right]
 /\left(  mx-1\right)  $. Indeed, we have a ring homomorphism%
@@ -43129,7 +43167,7 @@ _{I}=\left[  0\right]  _{\underset{I}{\equiv}}\right) \\
 \ \ \ \ \ \ \ \ \ \ \left(
 \begin{array}
 [c]{c}%
-\text{since Proposition \ref{thm.eqrel.eqcl.disj} \textbf{(e)} yields that}\\
+\text{since Theorem \ref{thm.eqrel.eqcl.disj} \textbf{(e)} yields that}\\
 \text{we have }a\underset{I}{\equiv}0\text{ if and only if }\left[  a\right]
 _{\underset{I}{\equiv}}=\left[  0\right]  _{\underset{I}{\equiv}}%
 \end{array}
@@ -43312,14 +43350,14 @@ particularly bold, \cite{Muir} is a goldmine of forgotten results).
 determinant used to be one of the central notions in mathematics}, and even
 predated the notion of matrices!
 (\href{https://www-history.mcs.st-and.ac.uk/HistTopics/Matrices_and_determinants.html}{Determinants
-first appear in a 1693 letter of Leibniz}. The word \textquotedblleft
-matrix\textquotedblright\ was coined in 1850 by J. J. Sylvester, as a
-\textquotedblleft womb\textquotedblright\ (this is what \textquotedblleft
-matrix\textquotedblright\ means in Latin) from which determinants spring out.)
-Determinants have become less central since, thanks to abstract algebra
-incorporating many ideas that were first stated in their language.
-Nevertheless, they are still one of the strongest tools on the algebraic side
-of mathematics.
+first appear in Europe in a 1693 letter of Leibniz}. The word
+\textquotedblleft matrix\textquotedblright\ was coined in 1850 by J. J.
+Sylvester, as a \textquotedblleft womb\textquotedblright\ (this is what
+\textquotedblleft matrix\textquotedblright\ means in Latin) from which
+determinants spring out.) Determinants have become less central since, thanks
+to abstract algebra incorporating many ideas that were first stated in their
+language. Nevertheless, they are still one of the strongest tools on the
+algebraic side of mathematics.
 
 \item \textbf{Multivariate polynomials} (i.e., polynomials in several
 variables). This is a highly useful topic, but it is rarely done justice in
@@ -43486,7 +43524,7 @@ nevertheless, cannot be expressed through $\sqrt[3]{}$ and $\sqrt{}$ signs
 until complex numbers are defined. Thus, it was the cubic equation that made
 complex numbers accepted.\footnote{There may be a moral here as well.}
 
-Cardano went on and
+Cardano's student Lodovico Ferrari went on and
 \href{https://en.wikipedia.org/wiki/Quartic_function#Solving_a_quartic_equation}{solved
 the general quartic equation} $ax^{4}+bx^{3}+cx^{2}+dx+e=0$ with an even
 longer formula. The proofs of these formulas have remained tricky and
@@ -44051,12 +44089,13 @@ Exercise \ref{exe.ent.mod.basics.k-power} is solved.
 \end{equation}
 for every $k\in\mathbb{N}$. (This is a well-known identity, and it appears
 (with $k$ renamed as $n$) as the first half of Exercise 1 on
-\href{https://www.cip.ifi.lmu.de/~grinberg/t/19s/hw0s.pdf}{homework set \#0}.)
+\href{https://darijgrinberg.gitlab.io/t/19s/hw0s.pdf}{homework set \#0}.)
 
-Now, let $k\in\mathbb{N}$. We have assumed that $a\equiv b\operatorname{mod}%
-n$. In other words, $n\mid a-b$. In other words, there exists an integer $c$
-such that $a-b=nc$. Consider this $c$. Now,
-(\ref{sol.exe.ent.mod.basics.k-power.2nd.gs}) yields%
+We have assumed that $a\equiv b\operatorname{mod}n$. In other words, $n\mid
+a-b$. In other words, there exists an integer $c$ such that $a-b=nc$. Consider
+this $c$.
+
+Now, let $k\in \mathbb{N}$. Then, (\ref{sol.exe.ent.mod.basics.k-power.2nd.gs}) yields%
 \begin{align*}
 a^{k}-b^{k}  &  =\underbrace{\left(  a-b\right)  }_{=nc}\left(  a^{k-1}%
 +a^{k-2}b+a^{k-3}b^{2}+\cdots+ab^{k-2}+b^{k-1}\right) \\
@@ -48118,8 +48157,8 @@ fact that $1\mid c$. Thus, for the rest of this proof, we WLOG assume that
 $e\neq1$. Hence, $e>1$ (since $e$ is a positive integer). Thus, Proposition
 \ref{prop.ent.prime.ex-pri-div} (applied to $e$ instead of $n$) shows that
 there exists at least one prime $p$ such that $p\mid e$. Consider this $p$.
-Theorem \ref{lem.ent.prime.vp-copr} \textbf{(a)} (applied to $e$ instead of
-$n$) shows that there exists a nonzero integer $u$ such that $u\perp p$ and
+Lemma \ref{lem.ent.prime.vp-copr} \textbf{(a)} (applied to $e$ instead of $n$)
+shows that there exists a nonzero integer $u$ such that $u\perp p$ and
 $e=up^{v_{p}\left(  e\right)  }$. Consider this $u$. From $e=up^{v_{p}\left(
 e\right)  }$, we obtain $u=e/p^{v_{p}\left(  e\right)  }$; therefore, $u$ is
 positive (since $e$ and $p^{v_{p}\left(  e\right)  }$ are positive).
@@ -49892,7 +49931,7 @@ $i\perp1$. In other words, $1$ is an element of the set $\left\{  i\in\left\{
 \textbf{only} element of this set (because every element of $\left\{
 i\in\left\{  1,2,\ldots,1\right\}  \ \mid\ i\perp1\right\}  $ must belong to
 the set $\left\{  1,2,\ldots,1\right\}  =\left\{  1\right\}  $ and thus must
-equal to $1$), we can thus conclude that $\left\{  i\in\left\{  1,2,\ldots
+equal $1$), we can thus conclude that $\left\{  i\in\left\{  1,2,\ldots
 ,1\right\}  \ \mid\ i\perp1\right\}  =\left\{  1\right\}  $.
 \par
 But the equality (\ref{eq.def.ent.phi.phi.1}) (applied to $n=1$) yields%
@@ -50308,7 +50347,7 @@ $p$, $1$ and $r$ instead of $a$, $b$, $n$ and $m$) yields $u^{1}\perp p^{r}$
 (since $r\in\mathbb{N}$). In other words, $u\perp p^{r}$ (since $u^{1}=u$). In
 other words, the integers $u$ and $p^{r}$ are coprime. Thus, Theorem
 \ref{thm.ent.phi.mult} (applied to $u$ and $p^{r}$ instead of $m$ and $n$)
-yield $\phi\left(  up^{r}\right)  =\phi\left(  u\right)  \cdot\phi\left(
+yields $\phi\left(  up^{r}\right)  =\phi\left(  u\right)  \cdot\phi\left(
 p^{r}\right)  $ (since $u$ and $p^{r}$ are positive integers). Now, applying
 the map $\phi$ to both sides of the equality $n=up^{r}$, we obtain
 $\phi\left(  n\right)  =\phi\left(  up^{r}\right)  =\phi\left(  u\right)
@@ -50688,7 +50727,7 @@ v_{p}\left(  k!\left(  n-k\right)  !\right)  \leq v_{p}\left(  n!\right)  .
 
 Now, forget that we fixed $p$. We thus have proven that each prime $p$
 satisfies $v_{p}\left(  k!\left(  n-k\right)  !\right)  \leq v_{p}\left(
-n!\right)  $. But Proposition \ref{prop.ent.prime.n|m} (applied to $k!\left(
+n!\right)  $. By Proposition \ref{prop.ent.prime.n|m} (applied to $k!\left(
 n-k\right)  !$ and $n!$ instead of $n$ and $m$), we have $k!\left(
 n-k\right)  !\mid n!$ if and only if each prime $p$ satisfies $v_{p}\left(
 k!\left(  n-k\right)  !\right)  \leq v_{p}\left(  n!\right)  $. Thus, we have
@@ -53641,10 +53680,9 @@ we obtain $\alpha^{n+1}=\alpha\alpha^{n}$. This proves Proposition
 
 \textbf{(b)} \textit{First proof of Proposition \ref{prop.CC.CC.power-rules}
 \textbf{(b)}:} Let $\alpha\in\mathbb{C}$ and $n,m\in\mathbb{N}$. Definition
-\ref{def.CC.CC.power} \textbf{(a)} yields $\alpha^{n}=\underbrace{\alpha
-\alpha\cdots\alpha}_{n\text{ times}}$ and $\alpha^{m}=\underbrace{\alpha
-\alpha\cdots\alpha}_{m\text{ times}}$. Multiplying these two equalities, we
-obtain%
+\ref{def.CC.CC.power} yields $\alpha^{n}=\underbrace{\alpha\alpha\cdots\alpha
+}_{n\text{ times}}$ and $\alpha^{m}=\underbrace{\alpha\alpha\cdots\alpha
+}_{m\text{ times}}$. Multiplying these two equalities, we obtain%
 \[
 \alpha^{n}\alpha^{m}=\underbrace{\alpha\alpha\cdots\alpha}_{n\text{ times}%
 }\cdot\underbrace{\alpha\alpha\cdots\alpha}_{m\text{ times}}%
@@ -53653,8 +53691,8 @@ obtain%
 Comparing this with%
 \[
 \alpha^{n+m}=\underbrace{\alpha\alpha\cdots\alpha}_{n+m\text{ times}%
-}\ \ \ \ \ \ \ \ \ \ \left(  \text{by Definition \ref{def.CC.CC.power}
-\textbf{(a)}}\right)  ,
+}\ \ \ \ \ \ \ \ \ \ \left(  \text{by Definition \ref{def.CC.CC.power}%
+}\right)  ,
 \]
 we obtain $\alpha^{n+m}=\alpha^{n}\alpha^{m}$. This proves Proposition
 \ref{prop.CC.CC.power-rules} \textbf{(b)}.
@@ -55612,7 +55650,7 @@ Andrica, \textit{Complex Numbers from A to\ldots Z}, 2nd edition, Springer
 Radicals}, The Harvard College Mathematics Review 2.1 (2008).\newline\url{https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.630.1024&rep=rep1&type=pdf}
 
 \bibitem[Bosch18]{Bosch}Siegfried Bosch, \textit{Algebra -- From the Viewpoint
-of Galois Theory}, Springer 2018. \newline\url{https://www.springer.com/la/book/9783319951768}
+of Galois Theory}, Springer 2018. \newline\url{https://doi.org/10.1007/978-3-319-95177-5}
 
 \bibitem[Bump02]{Bump02}Daniel Bump, \textit{Mathematics of the Rubik's Cube},
 lecture notes (in 2 versions).\newline\url{http://sporadic.stanford.edu/bump/match/rubik.html}
@@ -55624,7 +55662,7 @@ lecture notes (in 2 versions).\newline\url{http://sporadic.stanford.edu/bump/mat
 Algebra}, 31 October 2005.\newline\url{https://www.math.ubc.ca/~carrell/NB.pdf}
 
 \bibitem[Carrel17]{Carrel17}James B. Carrell, \textit{Groups, Matrices, and
-Vector Spaces: A Group Theoretic Approach}, Springer 2017.\newline\url{https://dx.doi.org/10.1007/978-0-387-79428-0}
+Vector Spaces: A Group Theoretic Approach}, Springer 2017.\newline\url{https://doi.org/10.1007/978-0-387-79428-0}
 
 \bibitem[Childs00]{Childs00}%
 \href{https://doi.org/10.1007/978-0-387-74725-5}{Lindsay N. Childs, \textit{A
@@ -55632,7 +55670,7 @@ Concrete Introduction to Higher Algebra}, 3rd edition, Springer 2009}.
 
 \bibitem[CoLiOs15]{CoLiOs15}David A. Cox, John Little, Donal O'Shea,
 \textit{Ideals, Varieties, and Algorithms}, Undergraduate Texts in
-Mathematics, 4th edition, Springer 2015.\newline\url{https://dx.doi.org/10.1007/978-3-319-16721-3}
+Mathematics, 4th edition, Springer 2015.\newline\url{https://doi.org/10.1007/978-3-319-16721-3}
 
 \bibitem[Conrad*]{Conrad*}Keith Conrad, \textit{Expository notes
 (\textquotedblleft blurbs\textquotedblright)}.\newline\url{https://kconrad.math.uconn.edu/blurbs/}
@@ -55662,13 +55700,15 @@ $, Wiley, 2nd edition 2013.
 
 \bibitem[daSilv12]{daSilv12}%
 \href{https://math.stackexchange.com/users/10704/}{Patrick Da Silva},
-\textit{\href{https://math.stackexchange.com/questions/108296/polynomial-in-mathbbqx-sending-integers-to-integers}{\textit{Polynomial
+\href{https://math.stackexchange.com/questions/108296/polynomial-in-mathbbqx-sending-integers-to-integers}{\textit{Polynomial
 in }$\mathbb{Q}\left[  x\right]  $\textit{ sending integers to integers?},
-math.stackexchange answer \#108318}}.
+math.stackexchange answer \#108318}.
 
 \bibitem[Day16]{Day}Martin V. Day, \textit{An Introduction to Proofs and the
 Mathematical Vernacular}, 7 December 2016.\newline%
-\url{https://www.math.vt.edu/people/day/ProofsBook/IPaMV.pdf} .
+\url{https://personal.math.vt.edu/day/ProofsBook/IPaMV.pdf}
+%\url{https://www.math.vt.edu/people/day/ProofsBook/IPaMV.pdf} .
+
 
 \bibitem[DumFoo04]{Dummit-Foote}David S. Dummit, Richard M. Foote,
 \textit{Abstract Algebra}, 3rd edition, Wiley 2004. \newline See
@@ -55677,20 +55717,20 @@ Mathematical Vernacular}, 7 December 2016.\newline%
 \bibitem[Dummit16]{Dummit16}Evan Dummit, \textit{Mathematical Cryptography,
 Spring 2016}, handouts.\newline\url{https://math.la.asu.edu/~dummit/handouts.html}
 
-\bibitem[Elman18]{Elman18}Richard Elman, \textit{Lectures on Abstract
-Algebra}, 17 September 2018.\newline\url{https://www.math.ucla.edu/~rse/algebra_book.pdf}
+\bibitem[Elman24]{Elman18}Richard Elman, \textit{Lectures on Abstract
+Algebra}, 21 September 2024.\newline\url{https://www.math.ucla.edu/~rse/algebra_book.pdf}
 
 \bibitem[ErGiZi61]{ErGiZi61}P. Erd\H{o}s, A. Ginzburg, A. Ziv, \textit{Theorem
 in the additive number theory}, Bull. Research Council Israel 10F (1961), pp.
 41--43.\newline\url{https://pdfs.semanticscholar.org/2860/2b7734c115bbab7141a1942a2c974057ddc0.pdf}
 
 \bibitem[Escofi01]{Escofi01}%
-\href{https://dx.doi.org/10.1007/978-1-4613-0191-2}{Jean-Pierre Escofier,
+\href{https://doi.org/10.1007/978-1-4613-0191-2}{Jean-Pierre Escofier,
 \textit{Galois Theory}, translated by Leila Schneps, Springer 2001}.
 
 \bibitem[Galvin17]{Galvin}David Galvin, \textit{Basic discrete mathematics},
 13 December 2017.\newline%
-\url{http://www-users.math.umn.edu/~dgrinber/comb/60610lectures2017-Galvin.pdf}
+\url{https://darijgrinberg.gitlab.io/t/17f/60610lectures2017-Galvin.pdf}
 \newline(The URL might change, and the text may get updated. In order to
 reliably obtain the version of 13 December 2017, you can use the archive.org
 Wayback Machine:
@@ -55718,36 +55758,39 @@ Concrete}, edition 2.6, 12 October 2016.\newline\url{https://homepage.divms.uiow
 modulo prime powers}, preprint.\newline\url{https://web.archive.org/web/20181024055320/http://ebooks.bharathuniv.ac.in/gdlc1/gdlc1/Engineering Merged Library v3.0/Andrew Granville/Binomial Coefficients Modulo Prime Powers (5579)/Binomial Coefficients Modulo Prime Powers - Andrew Granville.pdf}
 
 \bibitem[Grinbe15]{detnotes}Darij Grinberg, \textit{Notes on the combinatorial
-fundamentals of algebra}, 10 January 2019.\newline%
-\url{https://www.cip.ifi.lmu.de/~grinberg/primes2015/sols.pdf} \newline The
+fundamentals of algebra}, 26 November 2026.\newline%
+\url{https://darijgrinberg.gitlab.io/primes2015/sols.pdf} \newline The
 numbering of theorems and formulas in this link might shift when the project
 gets updated; for a \textquotedblleft frozen\textquotedblright\ version whose
 numbering is guaranteed to match that in the citations above, see
-\url{https://github.com/darijgr/detnotes/releases/tag/2019-01-10} or
-\href{https://arxiv.org/abs/2008.09862v1}{arXiv:2008.09862v1}.
+\url{https://github.com/darijgr/detnotes/releases/tag/2026-11-26}. A slightly
+older version is \href{https://arxiv.org/abs/2008.09862v3}{arXiv:2008.09862v3}.
 
 \bibitem[Grinbe16]{floor}Darij Grinberg, \textit{18.781 (Spring 2016): Floor
-and arithmetic functions}, 13 April 2019.\newline\url{https://www.cip.ifi.lmu.de/~grinberg/floor.pdf}
+and arithmetic functions}, 13 April 2019.\newline\url{https://darijgrinberg.gitlab.io/floor.pdf}
 
 \bibitem[Grinbe17]{lucas}Darij Grinberg, \textit{The Lucas and Babbage
-congruences}, 10 January 2019.\newline\url{https://www.cip.ifi.lmu.de/~grinberg/lucascong.pdf}
+congruences}, 10 January 2019.\newline\url{https://darijgrinberg.gitlab.io/lucascong.pdf}
 
 \bibitem[Grinbe18]{lina}Darij Grinberg, \textit{Notes on linear algebra},
 version of 13 December 2016.\newline\url{https://github.com/darijgr/lina}
 
 \bibitem[Grinbe19a]{regpol}Darij Grinberg, \textit{Regular elements of a ring,
 monic polynomials and \textquotedblleft lcm-coprimality\textquotedblright},
-2019.\newline\url{https://www.cip.ifi.lmu.de/~grinberg/algebra/regpol.pdf}
+2019.\newline\url{https://darijgrinberg.gitlab.io/algebra/regpol.pdf}
 
 \bibitem[Grinbe19b]{fpnexists}Darij Grinberg, \textit{The existence of finite
-fields, again}, 31 May 2019.\newline\url{https://www.cip.ifi.lmu.de/~grinberg/t/19s/fpnexists.pdf}
+fields, again}, 31 May 2019.\newline\url{https://darijgrinberg.gitlab.io/t/19s/fpnexists.pdf}
 
 \bibitem[GrKnPa94]{GKP}Ronald L. Graham, Donald E. Knuth, Oren Patashnik,
 \textit{Concrete Mathematics, Second Edition}, Addison-Wesley 1994.\newline
 See \url{https://www-cs-faculty.stanford.edu/~knuth/gkp.html} for errata.
 
 \bibitem[Hammac18]{Hammack}Richard Hammack, \textit{Book of Proof}, 3rd
-edition 2018.\newline\url{https://www.people.vcu.edu/~rhammack/BookOfProof/}
+edition 2018.\newline%
+\url{https://richardhammack.github.io/BookOfProof/Main.pdf}
+%\url{https://www.people.vcu.edu/~rhammack/BookOfProof/}
+
 
 \bibitem[Heffer17]{Hefferon}Jim Hefferon, \textit{Linear Algebra}, 3rd edition
 2017.\newline\url{http://joshua.smcvt.edu/linearalgebra/}
@@ -55802,9 +55845,11 @@ applications (1878--2014)}, arXiv:1409.3820v1.}
 v4.01, November 6, 2025.\newline\url{https://www.jmilne.org/math/CourseNotes/gt.html}
 
 \bibitem[Muir30]{Muir}%
-\href{http://phalanstere.univ-mlv.fr/~al/#Classiques}{Thomas Muir, \textit{The
-theory of determinants in the historical order of development}, 5 volumes
-(1906--1930), later reprinted by Dover.}
+\href{https://web.archive.org/web/20180328002253/http://www-igm.univ-mlv.fr/~al/}{Thomas
+Muir, \textit{The theory of determinants in the historical order of
+development}, 5 volumes (1906--1930), later reprinted by Dover.}
+%\url{http://phalanstere.univ-mlv.fr/~al/#Classiques}
+
 
 \bibitem[MuiMet60]{MuiMet60}Thomas Muir, \textit{A Treatise on the Theory of
 Determinants}, revised and enlarged by William H. Metzler, Dover 1960.
@@ -55840,7 +55885,7 @@ Algebra}, 2015.\newline\url{https://homepages.warwick.ac.uk/staff/S.Siksek/teach
 CRC Press 2015.\newline\url{https://web.archive.org/web/20190528180602/http://matematicaeducativa.com/foro/download/file.php?id=1647}
 
 \bibitem[Strick13]{Strickland}Neil Strickland, \textit{Linear mathematics for
-applications}, 21 July 2026.\newline\url{https://www.cip.ifi.lmu.de/~grinberg/t/19fla/MAS201.pdf}
+applications}, 21 July 2026.\newline\url{https://darijgrinberg.gitlab.io/t/19fla/MAS201.pdf}
 
 \bibitem[Swanso18]{Swanso18}Irena Swanson, \textit{Introduction to Analysis},
 with construction of the number systems, 25 July 2020.\newline\url{https://web.archive.org/web/20201012174324/http://people.reed.edu/~iswanson/analysisconstructR.pdf}

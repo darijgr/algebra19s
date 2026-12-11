@@ -168,7 +168,7 @@ U_{z} = \left\{  r \in\mathbb{K} \mid rz = zr = r \right\}  .
 
 \begin{enumerate}
 \item[\textbf{(c)}] Prove that $0 \in U_{z}$, and that every $a, b \in U_{z}$
-satisfy $a + b \in U_{z}$ and $ab \in U_{z}$.
+satisfy $a + b \in U_{z}$, $-a \in U_{z}$ and $ab \in U_{z}$.
 \end{enumerate}
 
 Thus, we can turn $U_{z}$ into a nonunital ring by endowing $U_{z}$ with the
@@ -208,7 +208,7 @@ $n$ (since $n\neq0$), and thus obtain $u=1$. Thus, $1=u\in n\mathbb{Z}$ (since
 $u$ is a unity of $n\mathbb{Z}$); in other words, $1$ is a multiple of $n$ (by
 the definition of $n\mathbb{Z}$). In other words, $n\mid1$. Thus, Proposition
 2.2.3 \textbf{(b)} in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}
 (applied to $a=n$ and $b=1$) yields $\left\vert n\right\vert \leq\left\vert
 1\right\vert $ (since $1\neq0$). Thus, $\left\vert n\right\vert \leq1=1$. This
 contradicts $\left\vert n\right\vert >1$. This contradiction shows that our
@@ -310,10 +310,10 @@ The element $0$ of $\mathbb{K}$ is an $r\in\mathbb{K}$ satisfying $rz=zr=r$
 r\in\mathbb{K}\mid rz=zr=r\right\}  $. This rewrites as $0\in U_{z}$ (since
 $U_{z}=\left\{  r\in\mathbb{K}\mid rz=zr=r\right\}  $).
 
-Hence, it remains to prove that every $a,b\in U_{z}$ satisfy $a+b\in U_{z}$
-and $ab\in U_{z}$.
+Hence, it remains to prove that every $a,b\in U_{z}$ satisfy $a+b\in U_{z}$,
+$-a\in U_z$ and $ab\in U_{z}$.
 
-So let $a,b\in U_{z}$. We must show that $a+b\in U_{z}$ and $ab\in U_{z}$.
+So let $a,b\in U_{z}$. We must show that $a+b\in U_{z}$, $-a\in U_z$ and $ab\in U_{z}$.
 
 We have $a\in U_{z}=\left\{  r\in\mathbb{K}\mid rz=zr=r\right\}  $. In other
 words, $a$ is an $r\in\mathbb{K}$ satisfying $rz=zr=r$. In other words, $a$ is
@@ -342,7 +342,15 @@ satisfying $rz=zr=r$. In other words, $ab\in\left\{  r\in\mathbb{K}\mid
 rz=zr=r\right\}  $. This rewrites as $ab\in U_{z}$ (since $U_{z}=\left\{
 r\in\mathbb{K}\mid rz=zr=r\right\}  $).
 
-So we have shown that $a+b\in U_{z}$ and $ab\in U_{z}$. This completes the
+Finally, $\left(-a\right)z=-\left(az\right)=-a$ (since $az=a$)
+and $z\left(-a\right)=-\left(za\right)=-a$ (since $za=a$), so that
+$\left(-a\right)z = z\left(-a\right) = -a$.
+That is, $-a$ is an $r \in \mathbb{K}$ satisfying $rz=zr=r$.
+In other words, $-a\in\left\{  r\in\mathbb{K}\mid
+rz=zr=r\right\}  $. This rewrites as $-a\in U_{z}$ (since $U_{z}=\left\{
+r\in\mathbb{K}\mid rz=zr=r\right\}  $).
+We have now shown that
+$a+b\in U_{z}$, $-a\in U_z$ and $ab\in U_{z}$. This completes the
 solution to part \textbf{(c)} of the exercise.
 
 \bigskip
@@ -497,9 +505,9 @@ and $n\in\mathbb{Z}$) is unambiguous.
 [Proof of Proposition \ref{prop.rings.Zscal.rules-nonunital}.]If $\mathbb{K}$
 is a ring (with a unity), then Proposition
 \ref{prop.rings.Zscal.rules-nonunital} is precisely Proposition 5.4.9 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}.
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}.
 But the proof of Proposition 5.4.9 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}
 nowhere uses the unity of $\mathbb{K}$. Thus, this proof still applies to the
 case where $\mathbb{K}$ is a nonunital ring. This proves Proposition
 \ref{prop.rings.Zscal.rules-nonunital}.
@@ -970,7 +978,7 @@ and%
 \]
 this rewrites as%
 \begin{equation}
-\left(  a+b\right)  c=\left(  np+mp,nz+pz+px+py+xz+yz\right)  .
+\left(  a+b\right)  c=\left(  np+mp,nz+mz+px+py+xz+yz\right)  .
 \label{sol.ring.dorroh.dist.pf.(a+b)c=}%
 \end{equation}
 
@@ -982,7 +990,7 @@ ac+bc  &  =\left(  np,nz+px+xz\right)  +\left(  mp,mz+py+yz\right) \\
 &  =\left(  np+mp,\underbrace{nz+px+xz+mz+py+yz}_{=nz+mz+px+py+xz+yz}\right)
 \\
 &  \qquad\left(  \text{by the definition of addition in }\mathbb{L}\right) \\
-&  =\left(  np+mp,nz+pz+px+py+xz+yz\right)  .
+&  =\left(  np+mp,nz+mz+px+py+xz+yz\right)  .
 \end{align*}
 Comparing this with \eqref{sol.ring.dorroh.dist.pf.(a+b)c=}, we obtain
 $\left(  a+b\right)  c=ac+bc$.
@@ -1125,7 +1133,7 @@ the first $n$ may no longer converge to $0$ when summed together.}
 reals. We shall prove \eqref{eq.exe.ent.more-sums.a.2}.
 
 Indeed, we recall the following fact (which is Lemma 2.14.8 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}):
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}):
 
 \begin{lemma}
 \label{lem.ent.phi.sum-div.n/d}Let $n$ be a positive integer. Let $d$ be a
@@ -1188,7 +1196,7 @@ exercise is solved.
 
 \textbf{(b)} Forget that we fixed $n$. We recall the following result
 (Proposition 2.8.3 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}):
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}):
 
 \begin{proposition}
 \label{prop.ent.floor.quorem}Let $a$ and $b$ be integers such that $b>0$.
@@ -1198,7 +1206,7 @@ $a//b$.
 
 Let us use the Iverson bracket notation. We also recall the following result
 (Exercise 2.17.2 \textbf{(a)} in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}):
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}):
 
 \begin{proposition}
 \label{prop.ent.n//k-as-sum}We have $n//k=\sum_{i=1}^{n}\left[  k\mid
@@ -1233,7 +1241,7 @@ This proves Corollary \ref{cor.ent.floor-mj-as-sum}.
 \end{proof}
 
 Finally, we recall the following result (Exercise 2 on
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/hw5s.pdf}{homework set \#5}):
+\href{https://darijgrinberg.gitlab.io/t/19s/hw5s.pdf}{homework set \#5}):
 
 \begin{proposition}
 \label{prop.Z[i].xx+yy.jac-num}Let $n$ be a positive integer. Then,%
@@ -1278,7 +1286,7 @@ n\right\vert =n$. Thus,
 n\right\vert .
 \]
 But if we had $2i+1\mid n$, then Proposition 2.2.3 \textbf{(b)} in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}
 (applied to $a=2i+1$ and $b=n$) would yield $\left\vert 2i+1\right\vert
 \leq\left\vert n\right\vert $, which would contradict $\left\vert
 2i+1\right\vert >\left\vert n\right\vert $. Hence, we cannot have $2i+1\mid
@@ -1311,7 +1319,7 @@ n\right]  . \label{pf.cor.Z[i].xx+yy.jac-num-sum.2}%
 
 
 Exercise 2.7.3 \textbf{(b)} in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}
 shows that the map%
 \begin{align*}
 \left\{  i\in\mathbb{N}\ \mid\ i\text{ is odd}\right\}   &  \rightarrow
@@ -1393,9 +1401,9 @@ positive divisors $d$ of $n$). A similar argument (but with the word
 even\textquotedblright, and with each appearance of \textquotedblleft%
 $3$\textquotedblright\ replaced by \textquotedblleft$1$\textquotedblright%
 \ \ \ \ \footnote{and with \textquotedblleft Exercise 2.7.3 \textbf{(b)} in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class
 notes}\textquotedblright\ replaced by \textquotedblleft Exercise 2.7.3
-\textbf{(a)} in \href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the
+\textbf{(a)} in \href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the
 class notes}\textquotedblright}) shows that%
 \begin{align}
 &  \sum_{\substack{i\in\mathbb{N};\\i\text{ is even}}}\left[  2i+1\mid
@@ -1544,7 +1552,7 @@ m\right]  \\\text{(by \eqref{sol.ent.more-sums.b.4})}}}\\
 
 Let $\mathbb{F}$ be a finite field such that $2\cdot1_{\mathbb{F}}%
 \neq0_{\mathbb{F}}$. In Exercise 5 of
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/hw6s.pdf}{homework set \#6},
+\href{https://darijgrinberg.gitlab.io/t/19s/hw6s.pdf}{homework set \#6},
 we have seen that $\left\vert \mathbb{F}\right\vert $ is odd, and that the
 number of squares in $\mathbb{F}$ is $\dfrac{1}{2}\left(  \left\vert
 \mathbb{F}\right\vert +1\right)  $.
@@ -1850,7 +1858,7 @@ other words, the map $F$ is injective.
 But $F$ is a map from the finite set $\mathbb{F}$ to the finite set
 $\mathbb{F}$, and these two finite sets satisfy $\left\vert \mathbb{F}%
 \right\vert \geq\left\vert \mathbb{F}\right\vert $. Hence, Theorem 2.15.5 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class
 notes}\footnote{This is the Pigeonhole Principle for Injections.} (applied to
 $A=\mathbb{F}$, $B=\mathbb{F}$ and $f=F$) shows that the map $F$ is bijective
 (since $F$ is injective). Thus, $F$ is surjective. In other words,
@@ -1963,7 +1971,7 @@ class, I am using the notation \textquotedblleft$f\left[  u\right]
 $\textquotedblright\ for the evaluation of $f$ at $u$. The more common
 notation for this is $f\left(  u\right)  $, but is too easily mistaken for a
 product. \newline Note also that we need to require $f$ to be a polynomial
-here, since $f\left[  x+a\right]  $ would not be defined if $f$ was merely an
+here, since $f\left[  x+a\right]  $ need not be defined if $f$ is merely an
 FPS.}
 \[
 f\left[  x+a\right]  =\sum_{n\in\mathbb{N}}\dfrac{1}{n!}\left(  D^{n}\left(
@@ -2009,7 +2017,7 @@ $\int f$. Prove the following:
 [\textbf{Hint:} Don't give too much detail; workable outlines are sufficient.
 Feel free to interchange summation signs without justification. For part
 \textbf{(c)}, it is easiest to first prove it in the particular case when $f =
-x^{a}$ and $g = x^{b}$ for some $f$ and $g$, and then obtain the general case
+x^{a}$ and $g = x^{b}$ for some $a,b\in\mathbb{N}$, and then obtain the general case
 by interchanging summations.]
 
 \subsection{Remark}
@@ -2696,7 +2704,7 @@ $\left(  i+1\right)  !=\left(  i+1\right)  \cdot i!$. An alternative way to
 prove \eqref{sol.pol.diff1.d.pf.bin-abs} is by expanding both binomial
 coefficients $\dbinom{k}{i}$ and $\dbinom{k}{i+1}$ using Exercise 3
 \textbf{(a)} on
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/index.html}{homework set \#0}.)
+\href{https://darijgrinberg.gitlab.io/t/19s/index.html}{homework set \#0}.)
 
 Now, $k>i$, so that $k-i\in\mathbb{N}$. The equality
 \eqref{sol.pol.diff1.d.pf.1} becomes%
@@ -2740,7 +2748,7 @@ obvious. The induction step proceeds by observing that if $n$ is a positive
 integer, then%
 \[
 \underbrace{D^{n}}_{=D\circ D^{n-1}}\left(  f\right)  =\left(  D\circ
-D^{n-1}\left(  f\right)  \right)  =D\left(  D^{n-1}\left(  f\right)  \right)
+D^{n-1}\right)  \left(  f\right)  =D\left(  D^{n-1}\left(  f\right)  \right)
 =\left(  D^{n-1}\left(  f\right)  \right)  ^{\prime}\qquad\left(  \text{by the
 definition of }D\right)  ,
 \]
@@ -2760,7 +2768,8 @@ $\deg\left(  D^{n}\left(  f\right)  \right)  \leq m-n<0$ (since $n>m$), so
 that $D^{n}\left(  f\right)  =0$. This proves Statement 10.]
 
 Now, assume that $\mathbb{Q}$ is a subring of $\mathbb{K}$. Let $f\in
-\mathbb{K}\left[  x\right]  $ be a polynomial. Let $m=\deg f$. Then, $f$ has
+\mathbb{K}\left[  x\right]  $ be a polynomial.
+Let $m=\deg f$ (or $m=0$ if $f=0$). Then, $f$ has
 degree $\leq m$. Hence, Statement 10 shows that $D^{n}\left(  f\right)  =0$
 for all integers $n>m$. Thus, $\dfrac{1}{n!}\underbrace{\left(  D^{n}\left(
 f\right)  \right)  }_{=0}\left[  a\right]  \cdot x^{n}=\dfrac{1}%
@@ -2780,7 +2789,8 @@ n\in\mathbb{N}\text{ satisfying }k<n. \label{sol.pol.diff1.e.pf.conv}%
 
 
 Write the polynomial $f$ in the form $f=\sum_{k=0}^{m}b_{k}x^{k}$ with
-$b_{0},b_{1},\ldots,b_{m}\in\mathbb{K}$. (We can do this, since $\deg f=m$.)
+$b_{0},b_{1},\ldots,b_{m}\in\mathbb{K}$. (We can do this, since $f$ has
+degree $\leq m$.)
 Then, for each $n\in\mathbb{N}$, we have%
 \begin{align}
 D^{n}\left(  f\right)   &  =D^{n}\left(  \sum_{k=0}^{m}b_{k}x^{k}\right)
@@ -2964,9 +2974,9 @@ D\neq\operatorname*{id}$. This solves part \textbf{(i)} of the exercise.
 
 \subsection{Remark}
 
-As we have mentioned above, $f$ needs to be a polynomial in part \textbf{(e)}
-of this exercise in order for $f\left[  x+a\right]  $ to be well-defined. But
-in the particular case when $a=0$, the evaluation $f\left[  x+a\right]  $ is
+As explained above, we required $f$ to be a polynomial in part \textbf{(e)}
+in order to ensure that $f\left[ x+a\right]$ is defined for every $a\in\mathbb{K}$.
+However, in the particular case when $a=0$, the evaluation $f\left[  x+a\right]  $ is
 well-defined for all $f\in\mathbb{K}\left[  \left[  x\right]  \right]  $
 (indeed, in this case, we have $f\left[  x+a\right]  =f\left[  x+0\right]
 =f\left[  x\right]  =f$). Thus, it is reasonable to ask whether the claim of
@@ -3105,9 +3115,17 @@ Exercise 5, we can define an analogue of the integration operator $J$ from
 Exercise 5. This will be a $\mathbb{K}$-linear map $\Sigma: \mathbb{K}\left[
 x \right]  \to\mathbb{K}\left[  x \right]  $ that sends each polynomial
 $\sum_{i=0}^{m} a_{i} \dbinom{x}{i}$ to $\sum_{i=0}^{m} a_{i} \dbinom{x}{i+1}$
-(this definition makes sense, because part \textbf{(d)} of this exercise shows
-that each polynomial can be written in the form $\sum_{i=0}^{m} a_{i}
-\dbinom{x}{i}$, uniquely except for ``leading zeroes''). Again, we have
+(this definition is easily seen to make sense\footnote{Indeed,
+part \textbf{(d)} of this exercise shows that each polynomial
+$f \in \KK\ive{x}$ can be written in the form
+$\sum_{i=0}^m a_i \dbinom{x}{i}$. Furthermore,
+it is easy to see (by applying part \textbf{(c)} and evaluating
+at $0$) that each of the coefficients $a_i$ in such a
+representation must be given by
+$a_i = \tup{\Delta^i f}\ive{0}$; thus,
+these coefficients $a_i$ are uniquely
+determined, except for ``leading zeroes''.}).
+Again, we have
 $\Delta\circ\Sigma= \operatorname{id}$ but $\Sigma\circ\Delta\neq
 \operatorname{id}$.
 
@@ -3346,7 +3364,7 @@ obvious. The induction step proceeds by observing that if $n$ is a positive
 integer, then%
 \[
 \underbrace{\Delta^{n}}_{=\Delta\circ\Delta^{n-1}}\left(  f\right)  =\left(
-\Delta\circ\Delta^{n-1}\left(  f\right)  \right)  =\Delta\left(  \Delta
+\Delta\circ\Delta^{n-1}\right)  \left(  f\right)  =\Delta\left(  \Delta
 ^{n-1}\left(  f\right)  \right)  ,
 \]
 and applying Statement 4 to $\Delta^{n-1}\left(  f\right)  $ instead of $f$.
@@ -3392,7 +3410,7 @@ This definition generalizes both
 \begin{itemize}
 \item the definition of $\dbinom{n}{k}$ in the case when $n\in\mathbb{Q}$ that
 we gave in class (Definition 2.17.1 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}), and
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}), and
 
 \item the definition of $\dbinom{x}{n}$ given in the above exercise (indeed,
 this is the particular case of Definition \ref{def.pol.general-binom} when $n$
@@ -3414,7 +3432,7 @@ $k\in\mathbb{Q}$ satisfy
 [Proof of Proposition \ref{prop.pol.general-binom.rec}.]Proposition
 \ref{prop.pol.general-binom.rec} can be proven using the same argument that
 was used to prove Theorem 2.17.8 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes}.
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes}.
 (The only difference is that $n$ is now an element of $\mathbb{K}\left[
 x\right]  $ and not of $\mathbb{Q}$.)
 \end{proof}
@@ -3433,7 +3451,7 @@ generalization of the Vandermonde convolution identity:
 
 Proposition \ref{prop.pol.general-binom.vander} generalizes the well-known
 Vandermonde convolution identity (Theorem 2.17.14 in
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class notes});
+\href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class notes});
 in fact, the latter is obtained if we require $a$ and $b$ to be rational
 numbers (rather than polynomials in $\mathbb{K}\left[  x\right]  $).
 
@@ -3465,7 +3483,7 @@ P=\dbinom{u+v}{n}\qquad\text{and}\ \ \ \ \ \ \ \ \ \ Q=\sum_{k=0}^{n}%
 \]
 in two indeterminates $u$ and $v$ over the ring $\mathbb{Q}$ (not over the
 ring $\mathbb{K}$). Now, the Vandermonde convolution identity (Theorem 2.17.14
-in \href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.pdf}{the class
+in \href{https://darijgrinberg.gitlab.io/t/19s/notes.pdf}{the class
 notes}) shows that $P\left[  \alpha,\beta\right]  =Q\left[  \alpha
 ,\beta\right]  $ for all $\alpha,\beta\in\mathbb{N}$ (where \textquotedblleft%
 $P\left[  \alpha,\beta\right]  $\textquotedblright\ means the result of
@@ -3666,7 +3684,7 @@ $m$:
 there exist elements $a_{0},a_{1},\ldots,a_{-1}\in\mathbb{K}$ such that
 $f=\sum_{i=0}^{-1}a_{i}\dbinom{x}{i}$\ \ \ \ \footnote{\textit{Proof.} Let
 $f\in\mathbb{K}\left[  x\right]  _{\leq-1}$. Then, $f\in\mathbb{K}\left[
-x\right]  _{\leq-1}=\left\{  0\right\}  =0$, so that $f=0$. Thus,
+x\right]  _{\leq-1}=\left\{  0\right\}  $, so that $f=0$. Thus,
 $f=\sum_{i=0}^{-1}0\dbinom{x}{i}$ (since $\sum_{i=0}^{-1}0\dbinom{x}%
 {i}=\left(  \text{empty sum}\right)  =0=f$). Hence, there exist elements
 $a_{0},a_{1},\ldots,a_{-1}\in\mathbb{K}$ such that $f=\sum_{i=0}^{-1}%
@@ -3760,8 +3778,9 @@ This solves part \textbf{(d)} of the exercise.
 
 \textbf{(e)} Let $f\in\mathbb{K}\left[  x\right]  $ be a polynomial.
 
-Let $m=\deg f$. Thus, $f$ is a polynomial of degree $\leq m$ (since $\deg
-f=m\leq m$). Hence, part \textbf{(d)} of this exercise shows that there exist
+Let $m=\deg f$ (or $m=0$ if $f=0$).
+Thus, $f$ is a polynomial of degree $\leq m$.
+Hence, part \textbf{(d)} of this exercise shows that there exist
 elements $a_{0},a_{1},\ldots,a_{m}\in\mathbb{K}$ such that $f=\sum_{i=0}%
 ^{m}a_{i}\dbinom{x}{i}$. Consider these $a_{0},a_{1},\ldots,a_{m}$.
 Substituting $x+a$ for $x$ in the equality $f=\sum_{i=0}^{m}a_{i}\dbinom{x}%
@@ -4037,14 +4056,14 @@ See \url{https://www-cs-faculty.stanford.edu/~knuth/gkp.html} for errata.
 
 \bibitem[Grinbe15]{detnotes}Darij Grinberg, \textit{Notes on the combinatorial
 fundamentals of algebra}, 10 January 2019.\newline%
-\url{http://www.cip.ifi.lmu.de/~grinberg/primes2015/sols.pdf} \newline The
+\url{https://darijgrinberg.gitlab.io/primes2015/sols.pdf} \newline The
 numbering of theorems and formulas in this link might shift when the project
 gets updated; for a \textquotedblleft frozen\textquotedblright\ version whose
 numbering is guaranteed to match that in the citations above, see
 \url{https://github.com/darijgr/detnotes/releases/tag/2019-01-10} .
 
 \bibitem[Grinbe18]{Grinbe18}Darij Grinberg, \textit{Why the log and exp series
-are mutually inverse}, May 11, 2018.\newline\url{http://www.cip.ifi.lmu.de/~grinberg/t/17f/logexp.pdf}
+are mutually inverse}, May 11, 2018.\newline\url{https://darijgrinberg.gitlab.io/t/17f/logexp.pdf}
 
 \bibitem[Loehr11]{Loehr-BC}%
 \href{http://www.math.vt.edu/people/nloehr/bijbook.html}{Nicholas A. Loehr,

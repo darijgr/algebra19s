@@ -253,7 +253,7 @@ U_z = \set{ r \in \KK \mid rz = zr = r }.
 \begin{enumerate}
 
 \item[\textbf{(c)}] Prove that $0 \in U_z$, and that every
-$a, b \in U_z$ satisfy $a + b \in U_z$ and $ab \in U_z$.
+$a, b \in U_z$ satisfy $a + b \in U_z$, $-a \in U_z$ and $ab \in U_z$.
 
 \end{enumerate}
 
@@ -449,7 +449,7 @@ together.}
 Let $\FF$ be a finite field such that
 $2 \cdot 1_{\FF} \neq 0_{\FF}$.
 In Exercise 5 of
-\href{http://www.cip.ifi.lmu.de/~grinberg/t/19s/hw6s.pdf}{homework set \#6},
+\href{https://darijgrinberg.gitlab.io/t/19s/hw6s.pdf}{homework set \#6},
 we have seen that
 $\abs{\FF}$ is odd, and that the number of squares in $\FF$ is
 $\dfrac{1}{2} \tup{ \abs{\FF} + 1 }$.
@@ -557,8 +557,8 @@ every polynomial $f \in \KK\ive{x}$ satisfies%
 The more common notation for this is $f \tup{u}$,
 but is too easily mistaken for a product. \\
 Note also that we need to require $f$ to be a
-polynomial here, since $f \ive{x+a}$ would not
-be defined if $f$ was merely an FPS.}
+polynomial here, since $f \ive{x+a}$ need not
+be defined if $f$ is merely an FPS.}
 \[
 f \ive{x+a} = \sum_{n \in \NN} \dfrac{1}{n!} \tup{D^n \tup{f}} \ive{a} \cdot x^n
 \qquad \text{for all $a \in \KK$} .
@@ -611,7 +611,7 @@ are sufficient.
 Feel free to interchange summation signs without justification.
 For part \textbf{(c)}, it is easiest to first prove it
 in the particular case when $f = x^a$ and $g = x^b$ for some
-$f$ and $g$, and then obtain the general case by interchanging
+$a,b \in \NN$, and then obtain the general case by interchanging
 summations.]
 
 \subsection{Remark}
@@ -765,11 +765,16 @@ This will be a $\KK$-linear map $\Sigma : \KK\ive{x} \to \KK\ive{x}$
 that sends each polynomial
 $\sum_{i=0}^m a_i \dbinom{x}{i}$ to
 $\sum_{i=0}^m a_i \dbinom{x}{i+1}$
-(this definition makes sense, because part \textbf{(d)}
-of this exercise
-shows that each polynomial can be written in the form
-$\sum_{i=0}^m a_i \dbinom{x}{i}$, uniquely except for
-``leading zeroes'').
+(this definition is easily seen to make sense\footnote{Indeed,
+part \textbf{(d)} of this exercise shows that each polynomial
+$f \in \KK\ive{x}$ can be written in the form
+$\sum_{i=0}^m a_i \dbinom{x}{i}$. Furthermore,
+it is easy to see (by applying part \textbf{(c)} and evaluating
+at $0$) that each of the coefficients $a_i$ in such a
+representation must be given by
+$a_i = \tup{\Delta^i f}\ive{0}$; thus,
+these coefficients $a_i$ are uniquely
+determined, except for ``leading zeroes''.}).
 Again, we have $\Delta \circ \Sigma = \id$ but
 $\Sigma \circ \Delta \neq \id$.
 
@@ -813,7 +818,7 @@ Part \textbf{(e)} of this exercise is a result of Newton.
 \begin{thebibliography}{99999999}                                                                                         %
 
 % Feel free to add your sources -- or copy some from the source code
-% of the class notes ( http://www.cip.ifi.lmu.de/~grinberg/t/19s/notes.tex ).
+% of the class notes ( https://darijgrinberg.gitlab.io/t/19s/notes.tex ).
 
 % \bibitem[Clark07]{Clark07}
 % Pete Clark, \textit{Gauss's circle problem},
